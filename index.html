@@ -365,6 +365,29 @@ body.cc .stage{cursor:none}
 .corner{position:absolute;bottom:2%;z-index:2;font-size:14px;color:var(--mute);letter-spacing:.02em}
 .corner.cl{left:0}.corner.cr{right:0}
 @media(max-width:760px){.stage{aspect-ratio:4/5;max-height:none}.hero h1.nm5{font-size:clamp(48px,17vw,96px)}.corner{font-size:12.5px}}
+
+/* paid media view */
+[data-view=paid] .ch{grid-template-columns:minmax(0,1fr)}[data-view=paid] .ch .side{position:static;max-width:860px}
+.pd-kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:34px 0 0}
+.pd-kp div{background:var(--card);border-radius:18px;padding:20px 22px;border:1px solid var(--line)}
+.pd-kp b{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(30px,3.6vw,46px);line-height:1;letter-spacing:-.02em;background:linear-gradient(120deg,var(--ink),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pd-kp span{display:block;margin-top:8px;font-size:13.5px;color:var(--mute)}
+.pd-tag{display:inline-block;font-size:12.5px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:3px 11px;margin-bottom:12px}
+.pd-viz{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.pd-viz h4{margin:0 0 12px;font-size:13px;font-weight:600;color:var(--mute);letter-spacing:.02em;text-transform:uppercase}
+.pd-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:13.5px;color:var(--mute)}
+.pd-bar{height:30px;border-radius:8px;background:var(--line);overflow:hidden}
+.pd-bar i{display:flex;align-items:center;justify-content:flex-end;height:100%;padding-right:10px;border-radius:8px;background:linear-gradient(90deg,#7a3a55,var(--acc));color:#fff;font-style:normal;font-weight:600;font-size:13px;white-space:nowrap}
+.pd-bar.dim i{background:#5a4650}
+.pd-note{font-size:12.5px;color:var(--mute);margin:12px 0 0}
+.pd-do{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.pd-do li{display:flex;gap:10px;font-size:15px;color:var(--mute)}
+.pd-do li:before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:50%;background:var(--acc)}
+.pd-fun{display:grid;gap:6px}
+.pd-fun div{margin:0 auto 0 0;padding:9px 14px;border-radius:10px;background:linear-gradient(90deg,#7a3a55,var(--acc));color:#fff;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;white-space:nowrap}
+.pd-fun b{font-weight:700}
+@media(max-width:900px){.pd-kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.pd-row{grid-template-columns:70px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -403,7 +426,7 @@ body.cc .stage{cursor:none}
 
 <section class="sec" id="skills" style="padding-top:0">
  <div class="w">
-  <div class="intro"><div><p class="kick">Skills</p><h2 class="big" data-split>Eight skills, starting with the work I want to do next.</h2></div><p>Every skill links to the case study that proves it. Hover a row for a preview.</p></div>
+  <div class="intro"><div><p class="kick">Skills</p><h2 class="big" data-split>Nine skills, starting with the work I want to do next.</h2></div><p>Every skill links to the case study that proves it. Hover a row for a preview.</p></div>
   <ol class="idx" id="idx"></ol>
  </div>
  <img loading="lazy" decoding="async" class="peek" id="peek" alt="">
@@ -411,8 +434,8 @@ body.cc .stage{cursor:none}
 
 <section class="sec" id="cases" style="background:var(--blush)">
  <div class="w">
-  <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Five areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
-  <div class="cases"><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a></div>
+  <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Six areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
+  <div class="cases"><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#3a1f2b,#7a3a55 55%,var(--acc));color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
    <div class="cv"><p>Want the full picture? I'll send my CV and references.</p><button class="btn" type="button" data-contact data-msg="Hi Lucas, could you send me your CV? We're hiring for ">Request my CV</button></div>
  </div>
 </section>
@@ -555,7 +578,56 @@ body.cc .stage{cursor:none}
   <figure class="rv"><img loading="lazy" decoding="async" src="img/ev3.webp" alt="Booth at night market"></figure>
   <figure class="rv"><img loading="lazy" decoding="async" src="img/ev4.webp" alt="Subscribe and get a gift sign"></figure>
  </div></article>
-<div class="pn"><a href="#design"><small>← Previous</small><b>Banners, print & photography</b></a><a class="nx" href="#product"><small>Next →</small><b>Wizy Salon prototypes</b></a></div></main>
+<div class="pn"><a href="#design"><small>← Previous</small><b>Banners, print & photography</b></a><a class="nx" href="#paid"><small>Next →</small><b>Paid media</b></a></div></main>
+</div>
+<div data-view="paid" hidden>
+<div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Paid media</p><h1 data-split>Ad spend that turns into leads.</h1><p>Meta Ads and Google Ads accounts I manage, plus a local-business growth plan. Client and campaign names are kept private.</p>
+<div class="pd-kp"><div><b>345</b><span>Meta campaigns run across two accounts</span></div><div><b>~CA$207K</b><span>ad spend across the Meta and Google accounts shown</span></div><div><b>9,024</b><span>leads from one real-estate Meta account</span></div><div><b>+96%</b><span>revenue for a local salon in 4 months</span></div></div></div>
+<main class="w">
+<article class="ch" id="s9"><div class="side">
+  <div class="n">Paid media &amp; growth<span class="lvl" data-l="3"></span></div>
+  <span class="pd-tag">Marketing strategy · Local business</span>
+  <h2 data-split>Nearly doubling a nail salon's revenue.</h2>
+  <p class="desc">A salon in Tennessee had hit its revenue ceiling. I rebuilt the service menu around premium services, launched a new seasonal pedicure every month and ran local ads within 5–10 miles. Keeping repeat customers while adding new ones made each new customer stack on top of the last.</p>
+  <div class="pd-viz"><h4>Revenue in 4 months</h4>
+   <div class="pd-row"><span>Before</span><div class="pd-bar dim"><i style="width:51%">~$210K</i></div></div>
+   <div class="pd-row"><span>After</span><div class="pd-bar"><i style="width:100%">~$411K · +96%</i></div></div></div>
+  <ul class="pd-do"><li>Menu rebuilt around Gel-X, deluxe pedicures and head spa combos to lift average order value</li><li>A new seasonal pedicure each month, and free upgrades instead of discounts</li><li>Targeted ads for higher-income customers within 5–10 miles</li></ul>
+  <div class="tags"><span>Strategy</span><span>Local ads</span><span>Pricing &amp; menu</span><span>Retention</span></div>
+ </div></article>
+<article class="ch"><div class="side">
+  <span class="pd-tag">Meta Ads · Real estate</span>
+  <h2 data-split>Scaling lead generation across 125 Meta campaigns.</h2>
+  <p class="desc">Lead-form, Messenger and remarketing campaigns for property projects, tested and refined from Dec 2024 to Oct 2026.</p>
+  <div class="pd-viz"><h4>From impressions to leads</h4><div class="pd-fun">
+   <div style="width:100%"><span>Impressions</span><b>33.6M</b></div><div style="width:72%"><span>Link clicks</span><b>664K · 1.98% CTR</b></div><div style="width:46%"><span>Leads</span><b>9,024</b></div></div>
+   <p class="pd-note">Bars show the order of the funnel, not to scale.</p></div>
+  <div class="proof"><div><strong>~CA$167K</strong><span>total spend, 125 campaigns</span></div><div><strong>~CA$3.8</strong><span>cost per lead, best campaigns</span></div></div>
+  <div class="tags"><span>Lead forms</span><span>Messenger</span><span>Remarketing</span></div>
+ </div></article>
+<article class="ch"><div class="side">
+  <span class="pd-tag">Meta Ads · Always-on testing</span>
+  <h2 data-split>Testing 220 campaigns to find what converts.</h2>
+  <p class="desc">A second account where I ran creative, audience and objective tests at scale: lead forms, Messenger conversations and remarketing, each labeled for clean comparison.</p>
+  <div class="proof"><div><strong>220</strong><span>campaigns in one ad account</span></div><div><strong>3</strong><span>test types: form, Messenger, remarketing</span></div></div>
+  <ul class="pd-do"><li>Consistent naming so every test can be compared side by side</li><li>Campaign-level spend, results, cost per result, reach and CTR tracked for each</li></ul>
+  <div class="tags"><span>A/B testing</span><span>Creative tests</span><span>Audiences</span></div>
+ </div></article>
+<article class="ch"><div class="side">
+  <span class="pd-tag">Google Ads · Education</span>
+  <h2 data-split>Search and YouTube campaigns at scale.</h2>
+  <p class="desc">Search, Demand Gen and Performance Max campaigns for an online education account, run from Dec 2024 to Oct 2026.</p>
+  <div class="proof"><div><strong>~CA$39.5K</strong><span>total spend</span></div><div><strong>~9,963</strong><span>conversions</span></div><div><strong>~CA$3.97</strong><span>per conversion</span></div><div><strong>1.03%</strong><span>conversion rate</span></div></div>
+  <div class="tags"><span>Search</span><span>Demand Gen</span><span>Performance Max</span><span>YouTube</span></div>
+ </div></article>
+<article class="ch"><div class="side">
+  <span class="pd-tag">AdX · Google Ads · Shopee Ads</span>
+  <h2 data-split>Display and shopping ads for health and skincare brands.</h2>
+  <p class="desc">Optimized AdX, Google Ads and Shopee Ads to increase conversions for two health and skincare brands.</p>
+  <div class="proof"><div><strong>821,787</strong><span>impressions</span></div><div><strong>2,510</strong><span>clicks (reporting window shown)</span></div><div><strong>0.305%</strong><span>CTR across two campaigns</span></div></div>
+  <div class="tags"><span>Display</span><span>Shopping</span><span>Banners</span></div>
+ </div></article>
+<div class="pn"><a href="#social"><small>← Previous</small><b>Social media, creators & paid social</b></a><a class="nx" href="#product"><small>Next →</small><b>Wizy Salon prototypes</b></a></div></main>
 </div>
 <div data-view="product" hidden>
 <div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Product prototyping</p><h1 data-split>A software product, prototyped by me.</h1><p>Clickable prototypes of a salon booking app and its marketing website, built on my own with Claude.</p></div>
@@ -571,7 +643,7 @@ body.cc .stage{cursor:none}
   <figure class="rv"><img loading="lazy" decoding="async" src="img/web_price.webp" alt="Pricing page prototype"></figure>
   <figure class="f rv"><img loading="lazy" decoding="async" src="img/web_main.webp" alt="Website homepage prototype"><figcaption>Website: homepage</figcaption></figure>
  </div></article>
-<div class="pn"><a href="#social"><small>← Previous</small><b>Social media, creators & paid social</b></a><a class="nx" href="#ecommerce"><small>Next →</small><b>Shopify & e-commerce</b></a></div></main>
+<div class="pn"><a href="#paid"><small>← Previous</small><b>Paid media</b></a><a class="nx" href="#ecommerce"><small>Next →</small><b>Shopify & e-commerce</b></a></div></main>
 </div>
 
 <footer class="end" id="contact">
@@ -619,16 +691,17 @@ const skills=[
  ['s7','Product prototyping',3,'img/proto_m.webp'],
  ['s6','Social media & creators',4,'img/soc3.webp'],
  ['s1','Shopify & e-commerce',5,'img/shop1.webp'],
- ['s8','Email marketing & automation',3,'img/auto1.webp']
+ ['s8','Email marketing & automation',3,'img/auto1.webp'],
+ ['s9','Paid media (Meta & Google Ads)',3,'img/shop1.webp']
 ];
-const PG={"s1": "ecommerce", "s2": "video", "s3": "design", "s4": "design", "s5": "video", "s6": "social", "s7": "product", "s8": "ecommerce"};
+const PG={"s1": "ecommerce", "s2": "video", "s3": "design", "s4": "design", "s5": "video", "s6": "social", "s7": "product", "s8": "ecommerce", "s9": "paid"};
 const names={5:'Expert',4:'Advanced',3:'Proficient',2:'Developing'};
 const dots=l=>'<span class="dots">'+[1,2,3,4,5].map(i=>'<b class="'+(i<=l?'on':'')+'"></b>').join('')+'</span>'+names[l];
 document.getElementById('idx').innerHTML=skills.map((s,i)=>'<li><a href="#'+PG[s[0]]+'" data-img="'+s[3]+'"><span class="rk">#'+(i+1)+'</span><span class="nm">'+s[1]+'</span><span class="lvl">'+dots(s[2])+'</span></a></li>').join('');
 for(const el of document.querySelectorAll('.lvl[data-l]'))el.innerHTML=dots(+el.dataset.l);
 skills.forEach((s,i)=>{const n=document.querySelector('#'+s[0]+' .n');n.insertAdjacentHTML('afterbegin','<span>#'+(i+1)+'</span>')});
 
-const VIEWS=['ecommerce','video','design','social','product'];
+const VIEWS=['ecommerce','video','design','social','paid','product'];
 const route=()=>{const h=decodeURIComponent(location.hash.slice(1));const v=VIEWS.includes(h)?h:'home';
  for(const el of document.querySelectorAll('[data-view]'))el.hidden=el.dataset.view!==v;
  if(v!=='home'){window.scrollTo(0,0)}else if(h){const t=document.getElementById(h);if(t)requestAnimationFrame(()=>t.scrollIntoView())}
