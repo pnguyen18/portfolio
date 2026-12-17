@@ -10,11 +10,11 @@
 /* VOICE occasion-bold but professional: a modern creative studio site for one multi-skilled marketer
    IDEA a showreel + service menu: work grouped by skill, ranked strongest first, proof beside every claim
    PICTURE big two-line name behind a translucent slime (three.js) that morphs into slime icons of each discipline as the cursor circles it; drag to spin, then two moving rows of real work; then each skill as a sticky chapter with its media
-   COLOUR gold #d9b46a hairlines and rims for a luxe edge; one night palette in both themes: plum-black #140a10 ground, soft white ink, neon pink #ff3d8b accent used sparingly (cursor, highlights, glow), dusty rose support; grain + glows for depth
+   COLOUR gold #d6ff4f hairlines and rims for a luxe edge; one night palette in both themes: plum-black #07120b ground, soft white ink, neon pink #3dff7a accent used sparingly (cursor, highlights, glow), dusty rose support; grain + glows for depth
    TYPE Inter Tight 600 display (tight, not stretched) + Inter text
    PAGES home (hero, about, ranked skills, case-study cards, experience, services, contact) + five case-study views routed on #hash
    LAYOUT laptop: name across the top, stats row, marquee rows full-bleed; chapters split sticky text left / media right; phone: everything stacks, galleries scroll sideways */
-:root{color-scheme:dark;--bg:#140a10;--ink:#f7eef2;--mute:#b9a5ae;--line:#2f1d27;--acc:#ff3d8b;--rose:#c98b8b;--blush:#1c0f17;--card:#1f121a;--dk:#0b0508;--dkink:#f7eef2;--sh:0 1px 2px rgba(0,0,0,.4),0 18px 40px -16px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.04)}
+:root{color-scheme:dark;--bg:#07120b;--ink:#eefbe9;--mute:#9db5a3;--line:#1b2e21;--acc:#3dff7a;--rose:#8fe0a8;--blush:#0c1a11;--card:#0f1f15;--dk:#040a06;--dkink:#eefbe9;--sh:0 1px 2px rgba(0,0,0,.4),0 18px 40px -16px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.04)}
 :root[data-theme]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px}
@@ -128,14 +128,14 @@ nav a:hover{color:var(--ink)}
 .end{background:var(--dk);color:var(--dkink);padding-block:clamp(64px,9vw,130px)}
 .end .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:36px 56px;align-items:end}
 .end h2{font-size:clamp(44px,7vw,104px);line-height:.95;letter-spacing:-.045em}
-.end h2 span{color:var(--acc);text-shadow:0 0 40px rgba(255,61,139,.45)}
-.end p{color:#bdb6b0;margin-top:20px;max-width:46ch;font-size:17px}
+.end h2 span{color:var(--acc);text-shadow:0 0 40px rgba(61,255,122,.45)}
+.end p{color:#a9bfae;margin-top:20px;max-width:46ch;font-size:17px}
 .end dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:24px 0 0;font-size:16px}
-.end dt{color:#8f8883}
+.end dt{color:#7e968a}
 .end dd{margin:0;overflow-wrap:anywhere}
-.mag{display:inline-flex;align-items:center;justify-content:center;width:150px;height:150px;border-radius:50%;background:var(--acc);color:#140a10;box-shadow:0 0 40px rgba(255,61,139,.45);font-weight:700;text-decoration:none;font-size:17px;margin-top:28px}
+.mag{display:inline-flex;align-items:center;justify-content:center;width:150px;height:150px;border-radius:50%;background:var(--acc);color:#07120b;box-shadow:0 0 40px rgba(61,255,122,.45);font-weight:700;text-decoration:none;font-size:17px;margin-top:28px}
 .me{border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#8f8883;font-size:13.5px;margin-top:56px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#7e968a;font-size:13.5px;margin-top:56px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media(max-width:900px){.ch{grid-template-columns:minmax(0,1fr)}.ch .side{position:static}.sub,.intro{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.job{grid-template-columns:minmax(0,1fr)}.end .w{grid-template-columns:minmax(0,1fr)}.me{max-width:260px}nav a.o{display:none}.idx a{grid-template-columns:2.2em minmax(0,1fr)}.idx .lvl{grid-column:2}.grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.edu,.credits{grid-template-columns:minmax(0,1fr)}}
@@ -196,7 +196,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 .lb-ov img{max-height:100%;max-width:100%;border-radius:10px;object-fit:contain}
 .lb-ov button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#111;font-size:20px;cursor:pointer}
 .lb-ov .x{top:14px;right:14px}.lb-ov .pv{left:14px;top:50%}.lb-ov .nv{right:14px;top:50%}
-.top-link{color:#bdb6b0}
+.top-link{color:#a9bfae}
 @media(max-width:900px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}.case,.case.wd{grid-column:span 1}.svc{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.por{max-width:280px}.cases{grid-template-columns:minmax(0,1fr)}.pn{grid-template-columns:minmax(0,1fr)}.pn a.nx{text-align:left}}
 
@@ -233,7 +233,7 @@ dialog.cf::backdrop{background:rgba(15,15,16,.55);backdrop-filter:blur(4px)}
 .cfw aside{background:var(--dk);color:var(--dkink);padding:28px;display:flex;flex-direction:column;gap:14px;border-radius:0 24px 24px 0}
 .cfw aside img{width:72px;height:72px;border-radius:50%;object-fit:cover}
 .cfw aside dl{display:grid;gap:4px 0;margin:0}
-.cfw aside dt{color:#8f8883;font-size:13px;margin-top:8px}
+.cfw aside dt{color:#7e968a;font-size:13px;margin-top:8px}
 .cfw aside dd{margin:0;overflow-wrap:anywhere}
 .cfw aside a{color:var(--dkink)}
 .cfw .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:16px}
@@ -265,54 +265,54 @@ body{background:radial-gradient(1200px 700px at 85% -10%,color-mix(in srgb,var(-
 .case .bd{transform:translateZ(30px)}
 .grid figure{box-shadow:var(--sh)}
 .cases,.grid{perspective:1400px}
-.ch .side h2{text-shadow:0 18px 40px rgba(58,31,43,.12)}
-.svc div,.recs div,.edu div,.cv,.flow div,.ads div,.proof div,.credits div{box-shadow:0 1px 2px rgba(58,31,43,.05),0 10px 24px -14px rgba(58,31,43,.25)}
+.ch .side h2{text-shadow:0 18px 40px rgba(18,48,29,.12)}
+.svc div,.recs div,.edu div,.cv,.flow div,.ads div,.proof div,.credits div{box-shadow:0 1px 2px rgba(18,48,29,.05),0 10px 24px -14px rgba(18,48,29,.25)}
 .svc div{background:var(--bg)}
 .hero h1 .ln span{transform-origin:50% 100%}
 .idx a{transform-style:preserve-3d}
 @media(max-width:700px){.por .fl{display:none}.mq-wrap{transform:none}}
 
 /* night depth */
-body{background:radial-gradient(1100px 700px at 80% -10%,rgba(255,61,139,.16),transparent 60%),radial-gradient(900px 700px at -10% 40%,rgba(201,139,139,.12),transparent 60%),var(--bg);background-attachment:fixed}
+body{background:radial-gradient(1100px 700px at 80% -10%,rgba(61,255,122,.16),transparent 60%),radial-gradient(900px 700px at -10% 40%,rgba(143,224,168,.12),transparent 60%),var(--bg);background-attachment:fixed}
 body::after{content:"";position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.orb.a{background:rgba(255,61,139,.35)}.orb.b{background:rgba(201,139,139,.35)}
+.orb.a{background:rgba(61,255,122,.35)}.orb.b{background:rgba(143,224,168,.35)}
 .hero{position:relative}
-.hero h1{position:relative;z-index:2;text-align:center;font-size:clamp(64px,13vw,200px);color:#fff;text-shadow:0 2px 0 rgba(20,10,16,.25),0 10px 50px rgba(20,10,16,.75)}
-.hero h1 .dot{color:#ff3d8b}
+.hero h1{position:relative;z-index:2;text-align:center;font-size:clamp(64px,13vw,200px);color:#fff;text-shadow:0 2px 0 rgba(7,18,11,.25),0 10px 50px rgba(7,18,11,.75)}
+.hero h1 .dot{color:#3dff7a}
 #blob{position:absolute;z-index:1;left:50%;top:50%;width:min(680px,90vw);height:min(680px,90vw);transform:translate(-50%,-50%);pointer-events:none}
 .hero .top{min-height:min(78vh,720px);align-items:center;justify-items:center}
 .hero .sub{position:relative;z-index:2}
 .side2{display:grid;gap:22px}
 .side2 .por{max-width:320px}
-.pill{background:var(--acc);color:#140a10;box-shadow:0 0 24px rgba(255,61,139,.45)}
-.pill i{background:#140a10}
-.btn{background:var(--acc);color:#140a10;border-color:var(--acc)}
+.pill{background:var(--acc);color:#07120b;box-shadow:0 0 24px rgba(61,255,122,.45)}
+.pill i{background:#07120b}
+.btn{background:var(--acc);color:#07120b;border-color:var(--acc)}
 .btn.o{color:var(--ink);border-color:var(--line)}
 .btn.o:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .kick{color:var(--acc)}
-.dots b.on{background:var(--acc);border-color:var(--acc);box-shadow:0 0 8px rgba(255,61,139,.6)}
+.dots b.on{background:var(--acc);border-color:var(--acc);box-shadow:0 0 8px rgba(61,255,122,.6)}
 .dots b{border-color:var(--mute)}
 .prog{box-shadow:0 0 12px var(--acc)}
 .case,.grid figure{box-shadow:var(--sh)}
-.case:hover{box-shadow:0 0 0 1px rgba(255,61,139,.35),0 30px 60px -20px rgba(255,61,139,.25)}
+.case:hover{box-shadow:0 0 0 1px rgba(61,255,122,.35),0 30px 60px -20px rgba(61,255,122,.25)}
 nav{background:color-mix(in srgb,var(--bg) 70%,transparent)}
 .cv{background:var(--card)}
 .steps div{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .svc div{background:var(--card)}
-.idx a:hover,.idx a:focus-visible{background:rgba(255,61,139,.07)}
-.chip{background:rgba(20,10,16,.75)!important;color:var(--ink)!important;backdrop-filter:blur(8px)}
+.idx a:hover,.idx a:focus-visible{background:rgba(61,255,122,.07)}
+.chip{background:rgba(7,18,11,.75)!important;color:var(--ink)!important;backdrop-filter:blur(8px)}
 .mq img{filter:saturate(.95)}
 /* scrollbar */
-html{scrollbar-width:thin;scrollbar-color:var(--acc) #1a0d14}
+html{scrollbar-width:thin;scrollbar-color:var(--acc) #0b1a10}
 ::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-track{background:#12080e}
-::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#ff3d8b,#c98b8b);border-radius:99px;border:2px solid #12080e}
-::-webkit-scrollbar-thumb:hover{background:#ff3d8b}
+::-webkit-scrollbar-track{background:#06100a}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#3dff7a,#8fe0a8);border-radius:99px;border:2px solid #06100a}
+::-webkit-scrollbar-thumb:hover{background:#3dff7a}
 /* cursor */
 .cur,.cur-d{position:fixed;left:0;top:0;z-index:80;pointer-events:none;border-radius:50%;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s}
-.cur{width:44px;height:44px;border:1.5px solid var(--acc);box-shadow:0 0 18px rgba(255,61,139,.55),inset 0 0 12px rgba(255,61,139,.25);display:grid;place-items:center;transition:width .3s,height .3s,background .3s,opacity .3s}
-.cur span{font:600 11px/1 Inter,sans-serif;color:#140a10;opacity:0;transition:opacity .2s}
-.cur.big{width:84px;height:84px;background:rgba(255,61,139,.9)}
+.cur{width:44px;height:44px;border:1.5px solid var(--acc);box-shadow:0 0 18px rgba(61,255,122,.55),inset 0 0 12px rgba(61,255,122,.25);display:grid;place-items:center;transition:width .3s,height .3s,background .3s,opacity .3s}
+.cur span{font:600 11px/1 Inter,sans-serif;color:#07120b;opacity:0;transition:opacity .2s}
+.cur.big{width:84px;height:84px;background:rgba(61,255,122,.9)}
 .cur.big span{opacity:1}
 .cur.press{width:30px;height:30px}
 .cur-d{width:6px;height:6px;background:var(--acc)}
@@ -326,19 +326,19 @@ html{scrollbar-width:thin;scrollbar-color:var(--acc) #1a0d14}
 .nm3 .stage{position:relative;display:block;width:clamp(260px,30vw,470px);aspect-ratio:5/6}
 .nm3 .ln{overflow:visible}
 #bot{position:absolute;inset:0;width:100%;height:100%}
-.bottip{position:absolute;left:0;top:0;z-index:3;pointer-events:none;white-space:nowrap;font:600 13px/1 Inter,sans-serif;letter-spacing:0;color:#140a10;background:var(--gold);padding:8px 12px;border-radius:99px;opacity:0;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.bottip{position:absolute;left:0;top:0;z-index:3;pointer-events:none;white-space:nowrap;font:600 13px/1 Inter,sans-serif;letter-spacing:0;color:#07120b;background:var(--gold);padding:8px 12px;border-radius:99px;opacity:0;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .bottip.on{opacity:1}
 .hint{position:relative;z-index:2;text-align:center;font-size:13.5px;color:var(--mute);margin-top:4px}
 .hero .top{min-height:auto;padding-top:clamp(8px,2vw,24px)}
 @media(max-width:760px){.hero h1.nm3{grid-template-columns:minmax(0,1fr);justify-items:center;font-size:clamp(56px,17vw,96px)}.nm3 .l1,.nm3 .l2{justify-self:center}.nm3 .stage{width:min(88vw,380px);margin-block:-4px}}
 /* gold detailing */
-:root{--gold:#d9b46a;--goldl:rgba(217,180,106,.38)}
+:root{--gold:#d6ff4f;--goldl:rgba(214,255,79,.38)}
 nav{border-bottom-color:var(--goldl)}
 .case,.grid figure,.svc div,.recs div,.edu div,.cv,.flow div,.ads div,.proof div,.credits div,.steps div,.facts div{border:1px solid var(--goldl)}
 .recs div{border-top:2px solid var(--gold)}
 .facts div{border-width:0 0 1px}
 .case .lb,.ch .n>span:first-child{color:var(--gold)}
-.tags span{border-color:var(--goldl);color:#e6d3a8}
+.tags span{border-color:var(--goldl);color:#e9ffb0}
 .intro,.stats,.idx,.recs div{border-top-color:var(--gold)!important}
 .idx{border-top:1px solid var(--gold)}
 .stats{border-top:1px solid var(--gold)}
@@ -353,7 +353,7 @@ dialog.cf{border:1px solid var(--goldl)}
 /* chrome hero v2 */
 .stage{position:relative;width:min(640px,92vw);aspect-ratio:1;margin-inline:auto;cursor:grab;touch-action:pan-y}
 .stage.grab{cursor:grabbing}
-.hero h1.nm4{position:absolute;inset:0;display:grid;place-items:center;margin:0;z-index:0;font-size:clamp(30px,5.2vw,74px);letter-spacing:.06em;text-transform:uppercase;font-weight:600;white-space:nowrap;color:#fff;text-shadow:0 0 30px rgba(255,61,139,.25)}
+.hero h1.nm4{position:absolute;inset:0;display:grid;place-items:center;margin:0;z-index:0;font-size:clamp(30px,5.2vw,74px);letter-spacing:.06em;text-transform:uppercase;font-weight:600;white-space:nowrap;color:#fff;text-shadow:0 0 30px rgba(61,255,122,.25)}
 .stage #bot{position:absolute;inset:0;width:100%;height:100%;z-index:1}
 .stage .bottip{z-index:3}
 body.cc .stage{cursor:none}
@@ -367,7 +367,7 @@ body.cc .stage{cursor:none}
 @media(max-width:760px){.stage{aspect-ratio:4/5;max-height:none}.hero h1.nm5{font-size:clamp(48px,17vw,96px)}.corner{font-size:12.5px}}
 
 /* paid media view */
-[data-view=paid] .ch{grid-template-columns:minmax(0,1fr)}[data-view=paid] .ch .side{position:static;max-width:860px}
+
 .pd-kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:34px 0 0}
 .pd-kp div{background:var(--card);border-radius:18px;padding:20px 22px;border:1px solid var(--line)}
 .pd-kp b{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(30px,3.6vw,46px);line-height:1;letter-spacing:-.02em;background:linear-gradient(120deg,var(--ink),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -377,22 +377,47 @@ body.cc .stage{cursor:none}
 .pd-viz h4{margin:0 0 12px;font-size:13px;font-weight:600;color:var(--mute);letter-spacing:.02em;text-transform:uppercase}
 .pd-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:13.5px;color:var(--mute)}
 .pd-bar{height:30px;border-radius:8px;background:var(--line);overflow:hidden}
-.pd-bar i{display:flex;align-items:center;justify-content:flex-end;height:100%;padding-right:10px;border-radius:8px;background:linear-gradient(90deg,#7a3a55,var(--acc));color:#fff;font-style:normal;font-weight:600;font-size:13px;white-space:nowrap}
-.pd-bar.dim i{background:#5a4650}
+.pd-bar i{display:flex;align-items:center;justify-content:flex-end;height:100%;padding-right:10px;border-radius:8px;background:linear-gradient(90deg,#1f8a45,var(--acc));color:#04210f;font-style:normal;font-weight:600;font-size:13px;white-space:nowrap}
+.pd-bar.dim i{background:#3f5546}
 .pd-note{font-size:12.5px;color:var(--mute);margin:12px 0 0}
 .pd-do{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
 .pd-do li{display:flex;gap:10px;font-size:15px;color:var(--mute)}
 .pd-do li:before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:50%;background:var(--acc)}
 .pd-fun{display:grid;gap:6px}
-.pd-fun div{margin:0 auto 0 0;padding:9px 14px;border-radius:10px;background:linear-gradient(90deg,#7a3a55,var(--acc));color:#fff;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;white-space:nowrap}
+.pd-fun div{margin:0 auto 0 0;padding:9px 14px;border-radius:10px;background:linear-gradient(90deg,#1f8a45,var(--acc));color:#04210f;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;white-space:nowrap}
 .pd-fun b{font-weight:700}
 @media(max-width:900px){.pd-kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.pd-row{grid-template-columns:70px minmax(0,1fr)}}
+
+[data-view=paid] .grid{grid-template-columns:minmax(0,1fr);gap:18px;align-content:start}
+[data-view=paid] .grid figure{background:#040a06;border:1px solid var(--line);border-radius:16px;transition:transform .35s,box-shadow .35s,border-color .35s;transform-style:preserve-3d}
+[data-view=paid] .grid figure::before{content:"";display:block;height:26px;background:#0b1a10 radial-gradient(circle at 14px 13px,#ff5f57 4px,transparent 5px) 0 0/auto no-repeat;border-bottom:1px solid var(--line);background-image:radial-gradient(circle at 14px 13px,#ff5f57 4px,transparent 5px),radial-gradient(circle at 30px 13px,#ffbd2e 4px,transparent 5px),radial-gradient(circle at 46px 13px,var(--acc) 4px,transparent 5px)}
+[data-view=paid] .grid figure:hover{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 20px 50px -20px rgba(61,255,122,.5)}
+[data-view=paid] .grid img{height:auto;object-fit:contain;display:block;cursor:zoom-in}
+.pd-hint{font-size:13px;color:var(--mute);margin:14px 0 0}.pd-hint b{color:var(--acc)}
+.pd-big{position:relative;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,40px);background:radial-gradient(90% 80% at 80% 0,rgba(61,255,122,.18),transparent 60%),#0a160e;overflow:hidden;min-height:380px;display:flex;flex-direction:column}
+.pd-big>b{font-family:"Inter Tight",sans-serif;font-size:clamp(64px,9vw,128px);line-height:.9;letter-spacing:-.04em;color:var(--acc);text-shadow:0 0 50px rgba(61,255,122,.5)}
+.pd-big>span{color:var(--mute);margin-top:8px}
+.pd-big .cols{display:flex;gap:18px;align-items:flex-end;height:170px;margin-top:auto;padding-top:20px}
+.pd-big .cols>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.pd-big .cols i{display:block;border-radius:10px 10px 4px 4px;background:#3f5546;transform-origin:bottom;animation:pdgrow 1.1s cubic-bezier(.2,.8,.2,1) both}
+.pd-big .cols i.hi{background:linear-gradient(180deg,var(--acc),#1f8a45);box-shadow:0 0 30px rgba(61,255,122,.45);animation-delay:.25s}
+.pd-big .cols em{font-style:normal;font-weight:700;font-family:"Inter Tight",sans-serif}
+.pd-big .cols small{color:var(--mute);font-size:12.5px}
+.pd-big p{font-size:13.5px;color:var(--mute);margin:16px 0 0}
+@keyframes pdgrow{from{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){.pd-big .cols i{animation:none}}
+/* play section */
+.play{position:relative;border:1px solid var(--line);border-radius:24px;background:radial-gradient(120% 90% at 50% 0,rgba(61,255,122,.10),transparent 60%),var(--card);padding:clamp(16px,2.4vw,28px);overflow:hidden}
+.play canvas{display:block;width:100%;height:auto;border-radius:16px;background:#040a06;touch-action:none;cursor:crosshair;box-shadow:inset 0 0 0 1px var(--line),0 0 40px -12px rgba(61,255,122,.45)}
+.play .hud{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;margin-top:14px;font-size:14px;color:var(--mute)}
+.play .hud b{font-family:"Inter Tight",sans-serif;font-size:22px;color:var(--ink);margin-left:6px}
+.play .hud .btn{padding:9px 18px}
 </style>
 </head>
 <body>
 <div class="prog" id="prog"></div><div class="orb a" aria-hidden="true"></div><div class="orb b" aria-hidden="true"></div>
-<nav><div class="w"><b><a href="#top" style="text-decoration:none">Lucas Nguyen</a></b><a href="#about" class="o">About</a><a href="#skills" class="o">Skills</a><a href="#cases">Work</a><a href="#experience" class="o">Experience</a><a href="#services" class="o">Team fit</a><button class="pill" type="button" data-contact><i></i>Get in touch</button></div></nav>
+<nav><div class="w"><b><a href="#top" style="text-decoration:none">Lucas Nguyen</a></b><a href="#about" class="o">About</a><a href="#skills" class="o">Skills</a><a href="#cases">Work</a><a href="#experience" class="o">Experience</a><a href="#services" class="o">Team fit</a><a href="#play" class="o">Play</a><button class="pill" type="button" data-contact><i></i>Get in touch</button></div></nav>
 
 <div data-view="home">
 <header class="hero" id="top">
@@ -435,7 +460,7 @@ body.cc .stage{cursor:none}
 <section class="sec" id="cases" style="background:var(--blush)">
  <div class="w">
   <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Six areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
-  <div class="cases"><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#3a1f2b,#7a3a55 55%,var(--acc));color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
+  <div class="cases"><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#12301d,#1f8a45 55%,var(--acc));color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
    <div class="cv"><p>Want the full picture? I'll send my CV and references.</p><button class="btn" type="button" data-contact data-msg="Hi Lucas, could you send me your CV? We're hiring for ">Request my CV</button></div>
  </div>
 </section>
@@ -456,6 +481,14 @@ body.cc .stage{cursor:none}
  <div><b>RMIT Creative Showcase "TRANSPARENT" 2016</b><span>Featured work · Scratchboard painting</span><p>The 2016 edition showed nearly 200 student works from fashion, design and communication. My scratchboard painting was one of the pieces chosen for it.</p></div>
  <div><video controls preload="none" playsinline poster="vid/rc2.webp" src="vid/rc2.mp4"></video><b>Epic MegaJam 2021</b><span>Team entry · "Gotta Go Fast", Unreal Engine 4</span><p>Epic Games' 7-day global game jam, themed "Running Out of Space", with 504 submissions from over 3,000 participants. In our Sparx team I built the physics-based obstacle gameplay and led UI programming, visual design and lighting.</p></div>
 </div></div>
+ </div>
+</section>
+
+<section class="sec" id="play" style="padding-top:0">
+ <div class="w">
+  <div class="intro"><div><p class="kick">Take a break</p><h2 class="big" data-split>Catch the leads.</h2></div><p>A tiny game about my day job: catch the leads, dodge the bounces. Move your mouse, finger or the arrow keys.</p></div>
+  <div class="play"><canvas id="game" width="960" height="420" aria-label="Lead Catcher game: move the landing page left and right to catch falling leads and avoid bounces"></canvas>
+   <div class="hud"><span>Leads<b id="g-score">0</b></span><span>Lives<b id="g-lives">3</b></span><span>Best<b id="g-best">0</b></span><button class="btn" type="button" id="g-btn">Start</button></div></div>
  </div>
 </section>
 
@@ -581,19 +614,20 @@ body.cc .stage{cursor:none}
 <div class="pn"><a href="#design"><small>← Previous</small><b>Banners, print & photography</b></a><a class="nx" href="#paid"><small>Next →</small><b>Paid media</b></a></div></main>
 </div>
 <div data-view="paid" hidden>
-<div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Paid media</p><h1 data-split>Ad spend that turns into leads.</h1><p>Meta Ads and Google Ads accounts I manage, plus a local-business growth plan. Client and campaign names are kept private.</p>
-<div class="pd-kp"><div><b>345</b><span>Meta campaigns run across two accounts</span></div><div><b>~CA$207K</b><span>ad spend across the Meta and Google accounts shown</span></div><div><b>9,024</b><span>leads from one real-estate Meta account</span></div><div><b>+96%</b><span>revenue for a local salon in 4 months</span></div></div></div>
+<div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Paid media</p><h1 data-split>Ad spend that turns into leads.</h1><p>Meta Ads and Google Ads accounts I manage, plus a local-business growth plan. Client and campaign names are hidden. Click any screenshot to enlarge.</p>
+<div class="pd-kp"><div><b data-to="345">345</b><span>Meta campaigns run across two accounts</span></div><div><b data-to="207" data-pre="~CA$" data-suf="K">~CA$207K</b><span>ad spend across the Meta and Google accounts shown</span></div><div><b data-to="9024" data-sep="1">9,024</b><span>leads from one real-estate Meta account</span></div><div><b data-to="96" data-pre="+" data-suf="%">+96%</b><span>revenue for a local salon in 4 months</span></div></div></div>
 <main class="w">
 <article class="ch" id="s9"><div class="side">
   <div class="n">Paid media &amp; growth<span class="lvl" data-l="3"></span></div>
   <span class="pd-tag">Marketing strategy · Local business</span>
   <h2 data-split>Nearly doubling a nail salon's revenue.</h2>
   <p class="desc">A salon in Tennessee had hit its revenue ceiling. I rebuilt the service menu around premium services, launched a new seasonal pedicure every month and ran local ads within 5–10 miles. Keeping repeat customers while adding new ones made each new customer stack on top of the last.</p>
-  <div class="pd-viz"><h4>Revenue in 4 months</h4>
-   <div class="pd-row"><span>Before</span><div class="pd-bar dim"><i style="width:51%">~$210K</i></div></div>
-   <div class="pd-row"><span>After</span><div class="pd-bar"><i style="width:100%">~$411K · +96%</i></div></div></div>
   <ul class="pd-do"><li>Menu rebuilt around Gel-X, deluxe pedicures and head spa combos to lift average order value</li><li>A new seasonal pedicure each month, and free upgrades instead of discounts</li><li>Targeted ads for higher-income customers within 5–10 miles</li></ul>
   <div class="tags"><span>Strategy</span><span>Local ads</span><span>Pricing &amp; menu</span><span>Retention</span></div>
+ </div><div class="grid"><div class="pd-big" aria-label="Revenue grew from about 210 thousand to about 411 thousand dollars in 4 months, up 96 percent">
+  <b>+96%</b><span>revenue in 4 months</span>
+  <div class="cols"><div><i style="height:51%"></i><em>~$210K</em><small>before</small></div><div><i class="hi" style="height:100%"></i><em>~$411K</em><small>after</small></div></div>
+  <p>Premium menu · monthly seasonal pedicure · local ads within 5–10 miles</p></div>
  </div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">Meta Ads · Real estate</span>
@@ -604,6 +638,9 @@ body.cc .stage{cursor:none}
    <p class="pd-note">Bars show the order of the funnel, not to scale.</p></div>
   <div class="proof"><div><strong>~CA$167K</strong><span>total spend, 125 campaigns</span></div><div><strong>~CA$3.8</strong><span>cost per lead, best campaigns</span></div></div>
   <div class="tags"><span>Lead forms</span><span>Messenger</span><span>Remarketing</span></div>
+ </div><div class="grid">
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd1.webp" alt="Meta Ads Manager campaign list for the 125-campaign account"><figcaption>Campaign list: spend, results, cost per result and CTR for each campaign. Client names hidden.</figcaption></figure>
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd2.webp" alt="Meta Ads Manager campaign list with account totals"><figcaption>Account totals: about CAD 167K spend (shown in VND), 33.6M impressions, 664K link clicks, 9,024 leads.</figcaption></figure>
  </div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">Meta Ads · Always-on testing</span>
@@ -612,6 +649,9 @@ body.cc .stage{cursor:none}
   <div class="proof"><div><strong>220</strong><span>campaigns in one ad account</span></div><div><strong>3</strong><span>test types: form, Messenger, remarketing</span></div></div>
   <ul class="pd-do"><li>Consistent naming so every test can be compared side by side</li><li>Campaign-level spend, results, cost per result, reach and CTR tracked for each</li></ul>
   <div class="tags"><span>A/B testing</span><span>Creative tests</span><span>Audiences</span></div>
+ </div><div class="grid">
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd3.webp" alt="Meta Ads Manager list of 220 campaigns with results and costs"><figcaption>Campaign-level spend, results, cost per result, reach and CTR. Client names hidden.</figcaption></figure>
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd4.webp" alt="Meta Ads Manager list showing test campaigns"><figcaption>Test campaigns run side by side with their results.</figcaption></figure>
  </div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">Google Ads · Education</span>
@@ -619,6 +659,8 @@ body.cc .stage{cursor:none}
   <p class="desc">Search, Demand Gen and Performance Max campaigns for an online education account, run from Dec 2024 to Oct 2026.</p>
   <div class="proof"><div><strong>~CA$39.5K</strong><span>total spend</span></div><div><strong>~9,963</strong><span>conversions</span></div><div><strong>~CA$3.97</strong><span>per conversion</span></div><div><strong>1.03%</strong><span>conversion rate</span></div></div>
   <div class="tags"><span>Search</span><span>Demand Gen</span><span>Performance Max</span><span>YouTube</span></div>
+ </div><div class="grid">
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd5.webp" alt="Google Ads campaign list with campaign types, bid strategies, cost and conversions"><figcaption>A partial view of the campaign list. Campaign names hidden; the totals cover the whole account.</figcaption></figure>
  </div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">AdX · Google Ads · Shopee Ads</span>
@@ -626,6 +668,8 @@ body.cc .stage{cursor:none}
   <p class="desc">Optimized AdX, Google Ads and Shopee Ads to increase conversions for two health and skincare brands.</p>
   <div class="proof"><div><strong>821,787</strong><span>impressions</span></div><div><strong>2,510</strong><span>clicks (reporting window shown)</span></div><div><strong>0.305%</strong><span>CTR across two campaigns</span></div></div>
   <div class="tags"><span>Display</span><span>Shopping</span><span>Banners</span></div>
+ </div><div class="grid">
+  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd6.webp" alt="Display banners and an ad platform report for two health and skincare brands"><figcaption>Banner creatives and the ad platform summary report.</figcaption></figure>
  </div></article>
 <div class="pn"><a href="#social"><small>← Previous</small><b>Social media, creators & paid social</b></a><a class="nx" href="#product"><small>Next →</small><b>Wizy Salon prototypes</b></a></div></main>
 </div>
@@ -669,7 +713,7 @@ body.cc .stage{cursor:none}
  <p class="note">This opens your own email app with the message ready to send to phung.nguyen92@gmail.com. Nothing is sent until you press send there.</p>
  <p class="ok" id="f-ok" role="status"></p>
 </form>
-<aside><img loading="lazy" decoding="async" src="img/me.webp" alt=""><div><b style="font-family:'Inter Tight',sans-serif;font-size:20px">Lucas Nguyen</b><br><span style="color:#bdb6b0;font-size:14px">Digital Marketing &amp; Content Specialist</span></div>
+<aside><img loading="lazy" decoding="async" src="img/me.webp" alt=""><div><b style="font-family:'Inter Tight',sans-serif;font-size:20px">Lucas Nguyen</b><br><span style="color:#a9bfae;font-size:14px">Digital Marketing &amp; Content Specialist</span></div>
  <dl><dt>Email</dt><dd><a href="mailto:phung.nguyen92@gmail.com">phung.nguyen92@gmail.com</a></dd><dt>Phone</dt><dd>+1 365-994-1810</dd><dt>Location</dt><dd>Toronto, Ontario</dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/lucasnguyen6688">linkedin.com/in/lucasnguyen6688</a></dd><dt>Languages</dt><dd>Vietnamese, English, French</dd></dl>
 </aside>
 <button class="x" type="button" id="cfx" aria-label="Close">✕</button>
@@ -741,11 +785,11 @@ if(window.THREE&&cv){try{
  const NS=64,U={t:{value:0},amp:{value:.16},m:{value:0},thick:{value:.62},sil:{value:new Array(NS).fill(1.35)}};
  const FS=`varying vec3 vN;varying vec3 vV;
  void main(){vec3 n=normalize(vN);vec3 r=reflect(-vV,n);float fr=pow(1.-max(dot(n,vV),0.),2.);
-  float y=r.y*.5+.5;vec3 sky=mix(vec3(.04,.02,.03),vec3(.7,.64,.68),smoothstep(.35,.95,y));
-  sky=mix(sky,vec3(1.,.24,.55),smoothstep(.15,.55,1.-abs(r.x+.2))*.55*(1.-y));
+  float y=r.y*.5+.5;vec3 sky=mix(vec3(.01,.03,.02),vec3(.6,.72,.64),smoothstep(.35,.95,y));
+  sky=mix(sky,vec3(.24,1.,.48),smoothstep(.15,.55,1.-abs(r.x+.2))*.55*(1.-y));
   sky+=(smoothstep(.47,.5,y)-smoothstep(.5,.55,y))*.8;
   float sp=pow(max(dot(r,normalize(vec3(.4,.8,.6))),0.),70.);
-  vec3 c=sky*.8+sp+fr*vec3(1.,.24,.55)*1.05;
+  vec3 c=sky*.8+sp+fr*vec3(.24,1.,.48)*1.05;
   float al=clamp(.26+fr*.85+sp+smoothstep(.55,.95,y)*.22,0.,1.);
   gl_FragColor=vec4(c,al);}`;
  const VS=noise+`uniform float t;uniform float amp;uniform float m;uniform float thick;uniform float sil[${NS}];varying vec3 vN;varying vec3 vV;
@@ -763,7 +807,7 @@ if(window.THREE&&cv){try{
  // small slime details
  const VS2=noise+`uniform float t;varying vec3 vN;varying vec3 vV;void main(){vec3 p=position+normal*sn(position*2.+vec3(t*.3,t*.2,0.))*.03;vN=normalize(normalMatrix*normal);vec4 mv=modelViewMatrix*vec4(p,1.);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}`;
  const cm=new T.ShaderMaterial({uniforms:{t:U.t},vertexShader:VS2,fragmentShader:FS,transparent:true,depthWrite:false});
- const gm=new T.ShaderMaterial({uniforms:{t:U.t},vertexShader:VS2,fragmentShader:`varying vec3 vN;varying vec3 vV;void main(){vec3 n=normalize(vN);vec3 r=reflect(-vV,n);float y=r.y*.5+.5;vec3 c=mix(vec3(.35,.22,.08),vec3(1.,.86,.55),smoothstep(.3,.9,y));c+=pow(max(dot(r,normalize(vec3(.4,.8,.6))),0.),50.);gl_FragColor=vec4(c,1.);}`});
+ const gm=new T.ShaderMaterial({uniforms:{t:U.t},vertexShader:VS2,fragmentShader:`varying vec3 vN;varying vec3 vV;void main(){vec3 n=normalize(vN);vec3 r=reflect(-vV,n);float y=r.y*.5+.5;vec3 c=mix(vec3(.06,.22,.1),vec3(.75,1.,.5),smoothstep(.3,.9,y));c+=pow(max(dot(r,normalize(vec3(.4,.8,.6))),0.),50.);gl_FragColor=vec4(c,1.);}`});
  const pill=(w,h,d,x,y,z)=>{const o=new T.Mesh(new T.SphereGeometry(1,40,28),cm);o.scale.set(w/2,h/2,d/2);o.position.set(x,y,z);return o};
  // silhouettes
  const S=(f)=>{const sh=new T.Shape();f(sh);return sh.getPoints(40)};
@@ -890,6 +934,61 @@ if(g&&ST&&!reduce){
 }
 }
 });
+</script>
+<script>
+(()=>{
+/* count-up KPIs */
+const fmt=(n,sep)=>sep?n.toLocaleString('en-US'):String(n);
+const kp=[...document.querySelectorAll('.pd-kp b[data-to]')];
+const run=b=>{const to=+b.dataset.to,pre=b.dataset.pre||'',suf=b.dataset.suf||'',sep=b.dataset.sep;
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){return}
+ const t0=performance.now(),d=1200;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);b.textContent=pre+fmt(Math.round(to*e),sep)+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target)}}),{threshold:.6});
+kp.forEach(b=>io.observe(b));
+/* tilt on screenshot frames */
+document.querySelectorAll('[data-view=paid] .grid figure').forEach(f=>{
+ if(!matchMedia('(hover:hover)').matches)return;
+ f.addEventListener('mousemove',e=>{const r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='perspective(900px) rotateY('+(x*6)+'deg) rotateX('+(-y*5)+'deg)'});
+ f.addEventListener('mouseleave',()=>{f.style.transform=''})});
+/* Lead Catcher */
+const cv=document.getElementById('game');if(!cv)return;const c=cv.getContext('2d');
+const W=cv.width,H=cv.height,$=id=>document.getElementById(id);
+const sc=$('g-score'),lv=$('g-lives'),bs=$('g-best'),btn=$('g-btn');
+let best=+(localStorage.getItem('leadBest')||0);bs.textContent=best;
+let st='idle',score,lives,px,items,spawn,speed,last,keys={};
+const G='#3dff7a',B='#ff4d6d';
+const reset=()=>{score=0;lives=3;px=W/2;items=[];spawn=0;speed=150;sc.textContent=0;lv.textContent=3};
+const pw=()=>120;
+const aim=x=>{const r=cv.getBoundingClientRect();px=Math.max(pw()/2,Math.min(W-pw()/2,(x-r.left)/r.width*W))};
+cv.addEventListener('pointermove',e=>aim(e.clientX));cv.addEventListener('pointerdown',e=>{aim(e.clientX);if(st!=='play')start()});
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){keys[e.key]=1;if(st==='play'){const r=cv.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)e.preventDefault()}}});
+addEventListener('keyup',e=>{delete keys[e.key]});
+const start=()=>{reset();st='play';btn.textContent='Restart';last=performance.now();requestAnimationFrame(loop)};
+btn.addEventListener('click',start);
+const over=()=>{st='over';if(score>best){best=score;localStorage.setItem('leadBest',best);bs.textContent=best}btn.textContent='Play again'};
+const draw=()=>{
+ c.clearRect(0,0,W,H);
+ c.strokeStyle='rgba(61,255,122,.08)';c.lineWidth=1;for(let x=0;x<W;x+=40){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=40){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
+ for(const it of items){c.save();c.translate(it.x,it.y);c.shadowBlur=18;c.shadowColor=it.bad?B:G;c.fillStyle=it.bad?B:G;
+  c.beginPath();c.arc(0,0,17,0,7);c.fill();c.shadowBlur=0;c.fillStyle='#04210f';c.font='700 15px Inter,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(it.bad?'×':'+1',0,1);c.restore()}
+ const y=H-34;c.save();c.shadowBlur=22;c.shadowColor=G;c.fillStyle='#0f1f15';c.strokeStyle=G;c.lineWidth=2;
+ c.beginPath();c.roundRect(px-pw()/2,y,pw(),22,8);c.fill();c.stroke();c.restore();
+ c.fillStyle=G;c.font='600 11px Inter,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('LANDING PAGE',px,y+11);
+ if(st!=='play'){c.fillStyle='rgba(4,10,6,.72)';c.fillRect(0,0,W,H);c.fillStyle='#eefbe9';c.textAlign='center';c.font='700 38px "Inter Tight",Inter,sans-serif';
+  c.fillText(st==='over'?'Final: '+score+' leads':'Catch the leads',W/2,H/2-16);c.fillStyle=G;c.font='600 17px Inter,sans-serif';c.fillText(st==='over'?'Tap or press Play again':'Tap here or press Start',W/2,H/2+26)}};
+const loop=t=>{if(st!=='play')return draw();
+ const dt=Math.min(.05,(t-last)/1000);last=t;
+ if(keys.ArrowLeft)px=Math.max(pw()/2,px-520*dt);if(keys.ArrowRight)px=Math.min(W-pw()/2,px+520*dt);
+ spawn-=dt;if(spawn<=0){items.push({x:30+Math.random()*(W-60),y:-20,bad:Math.random()<.28});spawn=Math.max(.32,.85-score*.012)}
+ speed=150+score*5;
+ for(const it of items)it.y+=speed*dt;
+ const y=H-34;
+ items=items.filter(it=>{if(it.y>y-6&&it.y<y+24&&Math.abs(it.x-px)<pw()/2+8){if(it.bad){lives--;lv.textContent=lives;}else{score++;sc.textContent=score}return false}
+  if(it.y>H+20){if(!it.bad){lives--;lv.textContent=lives}return false}return true});
+ if(lives<=0){draw();return over(),draw()}
+ draw();requestAnimationFrame(loop)};
+reset();draw();
+})();
 </script>
 </body>
 </html>
