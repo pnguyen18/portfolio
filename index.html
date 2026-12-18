@@ -407,6 +407,24 @@ body.cc .stage{cursor:none}
 .pd-big p{font-size:13.5px;color:var(--mute);margin:16px 0 0}
 @keyframes pdgrow{from{transform:scaleY(0)}}
 @media(prefers-reduced-motion:reduce){.pd-big .cols i{animation:none}}
+.pd-sc{border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.4vw,28px);background:radial-gradient(90% 70% at 90% 0,rgba(61,255,122,.14),transparent 60%),#0a160e}
+.pd-sc .m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pd-sc .m div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pd-sc .m b{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.02em;color:var(--acc)}
+.pd-sc .m span{font-size:12.5px;color:var(--mute)}
+.pd-sc h4{margin:22px 0 10px;font-size:12.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+.pd-sc .calc{font-size:12.5px;color:var(--mute);margin:14px 0 0;line-height:1.5}
+.pd-sc .dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(18px,1fr));gap:6px}
+.pd-sc .dots i{aspect-ratio:1;border-radius:50%;background:var(--acc);box-shadow:0 0 10px rgba(61,255,122,.6);opacity:0;transform:scale(.3);transition:opacity .4s,transform .4s}
+.pd-sc .dots.sm{grid-template-columns:repeat(auto-fill,minmax(12px,1fr));gap:4px}
+.pd-sc .dots.on i{opacity:1;transform:none}
+.pd-sc .dots i:hover{background:var(--gold);transform:scale(1.5)}
+.pd-sc .hund{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;max-width:520px}.pd-sc .hund i{aspect-ratio:1;border-radius:50%;background:var(--line)}.pd-sc .hund i:first-child{background:var(--acc);box-shadow:0 0 14px var(--acc);animation:pdpulse 1.6s ease-in-out infinite}@keyframes pdpulse{50%{transform:scale(1.5)}}.pd-sc .gauge{--p:calc(var(--v)*1%);position:relative;width:200px;height:200px;margin:6px 0;border-radius:50%;background:conic-gradient(var(--acc) 0 var(--p),var(--line) 0);display:grid;place-content:center;text-align:center;box-shadow:0 0 40px -10px rgba(61,255,122,.5)}
+.pd-sc .gauge::before{content:"";position:absolute;inset:16px;border-radius:50%;background:#0a160e}
+.pd-sc .gauge b,.pd-sc .gauge span{position:relative}
+.pd-sc .gauge b{font-family:"Inter Tight",sans-serif;font-size:38px;color:var(--ink)}
+.pd-sc .gauge span{font-size:12.5px;color:var(--mute)}
+@media(max-width:700px){.pd-sc .m{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* play section */
 .play{position:relative;border:1px solid var(--line);border-radius:24px;background:radial-gradient(120% 90% at 50% 0,rgba(61,255,122,.10),transparent 60%),var(--card);padding:clamp(16px,2.4vw,28px);overflow:hidden}
 .play canvas{display:block;width:100%;height:auto;border-radius:16px;background:#040a06;touch-action:none;cursor:crosshair;box-shadow:inset 0 0 0 1px var(--line),0 0 40px -12px rgba(61,255,122,.45)}
@@ -614,7 +632,7 @@ body.cc .stage{cursor:none}
 <div class="pn"><a href="#design"><small>← Previous</small><b>Banners, print & photography</b></a><a class="nx" href="#paid"><small>Next →</small><b>Paid media</b></a></div></main>
 </div>
 <div data-view="paid" hidden>
-<div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Paid media</p><h1 data-split>Ad spend that turns into leads.</h1><p>Meta Ads and Google Ads accounts I manage, plus a local-business growth plan. Client and campaign names are hidden. Click any screenshot to enlarge.</p>
+<div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Paid media</p><h1 data-split>Ad spend that turns into leads.</h1><p>Meta Ads and Google Ads accounts I manage, plus a local-business growth plan. Client and campaign names are hidden. Every figure comes from the ad account reports.</p>
 <div class="pd-kp"><div><b data-to="345">345</b><span>Meta campaigns run across two accounts</span></div><div><b data-to="207" data-pre="~CA$" data-suf="K">~CA$207K</b><span>ad spend across the Meta and Google accounts shown</span></div><div><b data-to="9024" data-sep="1">9,024</b><span>leads from one real-estate Meta account</span></div><div><b data-to="96" data-pre="+" data-suf="%">+96%</b><span>revenue for a local salon in 4 months</span></div></div></div>
 <main class="w">
 <article class="ch" id="s9"><div class="side">
@@ -636,41 +654,27 @@ body.cc .stage{cursor:none}
   <div class="pd-viz"><h4>From impressions to leads</h4><div class="pd-fun">
    <div style="width:100%"><span>Impressions</span><b>33.6M</b></div><div style="width:72%"><span>Link clicks</span><b>664K · 1.98% CTR</b></div><div style="width:46%"><span>Leads</span><b>9,024</b></div></div>
    <p class="pd-note">Bars show the order of the funnel, not to scale.</p></div>
-  <div class="proof"><div><strong>~CA$167K</strong><span>total spend, 125 campaigns</span></div><div><strong>~CA$3.8</strong><span>cost per lead, best campaigns</span></div></div>
   <div class="tags"><span>Lead forms</span><span>Messenger</span><span>Remarketing</span></div>
- </div><div class="grid">
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd1.webp" alt="Meta Ads Manager campaign list for the 125-campaign account"><figcaption>Campaign list: spend, results, cost per result and CTR for each campaign. Client names hidden.</figcaption></figure>
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd2.webp" alt="Meta Ads Manager campaign list with account totals"><figcaption>Account totals: about CAD 167K spend (shown in VND), 33.6M impressions, 664K link clicks, 9,024 leads.</figcaption></figure>
- </div></article>
+ </div><div class="grid"><div class="pd-sc"><div class="m"><div><b>CA$167K</b><span>total spend</span></div><div><b>33.6M</b><span>impressions</span></div><div><b>664K</b><span>link clicks</span></div><div><b>1.98%</b><span>CTR</span></div><div><b>9,024</b><span>leads</span></div><div><b>CA$3.8</b><span>best cost per lead</span></div></div><h4>125 campaigns, one dot each</h4><div class="dots" data-n="125"></div><p class="calc">Calculated from the totals: blended cost per lead ≈ CA$18.5 (167K ÷ 9,024), cost per click ≈ CA$0.25, CPM ≈ CA$5.0. The CA$3.8 is the best campaigns only. Source: ad account totals, Dec 2024 – Oct 2026.</p></div></div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">Meta Ads · Always-on testing</span>
   <h2 data-split>Testing 220 campaigns to find what converts.</h2>
   <p class="desc">A second account where I ran creative, audience and objective tests at scale: lead forms, Messenger conversations and remarketing, each labeled for clean comparison.</p>
-  <div class="proof"><div><strong>220</strong><span>campaigns in one ad account</span></div><div><strong>3</strong><span>test types: form, Messenger, remarketing</span></div></div>
   <ul class="pd-do"><li>Consistent naming so every test can be compared side by side</li><li>Campaign-level spend, results, cost per result, reach and CTR tracked for each</li></ul>
   <div class="tags"><span>A/B testing</span><span>Creative tests</span><span>Audiences</span></div>
- </div><div class="grid">
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd3.webp" alt="Meta Ads Manager list of 220 campaigns with results and costs"><figcaption>Campaign-level spend, results, cost per result, reach and CTR. Client names hidden.</figcaption></figure>
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd4.webp" alt="Meta Ads Manager list showing test campaigns"><figcaption>Test campaigns run side by side with their results.</figcaption></figure>
- </div></article>
+ </div><div class="grid"><div class="pd-sc"><div class="m"><div><b>220</b><span>campaigns in one account</span></div><div><b>3</b><span>test types: form, Messenger, remarketing</span></div></div><h4>220 campaigns, one dot each</h4><div class="dots sm" data-n="220"></div><p class="calc">Every campaign is labeled by test type, so creatives, audiences and objectives can be compared side by side. Source: ad account campaign list.</p></div></div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">Google Ads · Education</span>
   <h2 data-split>Search and YouTube campaigns at scale.</h2>
   <p class="desc">Search, Demand Gen and Performance Max campaigns for an online education account, run from Dec 2024 to Oct 2026.</p>
-  <div class="proof"><div><strong>~CA$39.5K</strong><span>total spend</span></div><div><strong>~9,963</strong><span>conversions</span></div><div><strong>~CA$3.97</strong><span>per conversion</span></div><div><strong>1.03%</strong><span>conversion rate</span></div></div>
   <div class="tags"><span>Search</span><span>Demand Gen</span><span>Performance Max</span><span>YouTube</span></div>
- </div><div class="grid">
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd5.webp" alt="Google Ads campaign list with campaign types, bid strategies, cost and conversions"><figcaption>A partial view of the campaign list. Campaign names hidden; the totals cover the whole account.</figcaption></figure>
- </div></article>
+ </div><div class="grid"><div class="pd-sc"><div class="m"><div><b>CA$39.5K</b><span>total spend</span></div><div><b>~9,963</b><span>conversions</span></div><div><b>CA$3.97</b><span>per conversion</span></div><div><b>1.03%</b><span>conversion rate</span></div></div><h4>Out of every 100 clicks, about 1 converts</h4><div class="hund"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="calc">Spend CA$39.5K ÷ ~9,963 conversions ≈ CA$3.97 per conversion. Source: Google Ads account totals (₫727.9M), Dec 2024 – Oct 2026.</p></div></div></article>
 <article class="ch"><div class="side">
   <span class="pd-tag">AdX · Google Ads · Shopee Ads</span>
   <h2 data-split>Display and shopping ads for health and skincare brands.</h2>
   <p class="desc">Optimized AdX, Google Ads and Shopee Ads to increase conversions for two health and skincare brands.</p>
-  <div class="proof"><div><strong>821,787</strong><span>impressions</span></div><div><strong>2,510</strong><span>clicks (reporting window shown)</span></div><div><strong>0.305%</strong><span>CTR across two campaigns</span></div></div>
   <div class="tags"><span>Display</span><span>Shopping</span><span>Banners</span></div>
- </div><div class="grid">
-  <figure class="rv"><img loading="lazy" decoding="async" src="img/pd6.webp" alt="Display banners and an ad platform report for two health and skincare brands"><figcaption>Banner creatives and the ad platform summary report.</figcaption></figure>
- </div></article>
+ </div><div class="grid"><div class="pd-sc"><div class="m"><div><b>821,787</b><span>impressions</span></div><div><b>2,510</b><span>clicks</span></div><div><b>0.305%</b><span>CTR</span></div></div><h4>Impressions to clicks</h4><div class="pd-fun"><div style="width:100%"><span>Impressions</span><b>821,787</b></div><div style="width:34%"><span>Clicks</span><b>2,510</b></div></div><p class="calc">CTR 0.305% across two campaigns in the reporting window shown (3,061 total clicks). Source: ad platform summary report.</p></div></div></article>
 <div class="pn"><a href="#social"><small>← Previous</small><b>Social media, creators & paid social</b></a><a class="nx" href="#product"><small>Next →</small><b>Wizy Salon prototypes</b></a></div></main>
 </div>
 <div data-view="product" hidden>
@@ -945,6 +949,9 @@ const run=b=>{const to=+b.dataset.to,pre=b.dataset.pre||'',suf=b.dataset.suf||''
  const t0=performance.now(),d=1200;const f=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);b.textContent=pre+fmt(Math.round(to*e),sep)+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target)}}),{threshold:.6});
 kp.forEach(b=>io.observe(b));
+/* dots */
+document.querySelectorAll('.pd-sc .dots').forEach(d=>{const n=+d.dataset.n;d.innerHTML='<i></i>'.repeat(n);
+ const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();[...d.children].forEach((c,i)=>c.style.transitionDelay=Math.min(i*8,900)+'ms');d.classList.add('on')}},{threshold:.3});o.observe(d)});
 /* tilt on screenshot frames */
 document.querySelectorAll('[data-view=paid] .grid figure').forEach(f=>{
  if(!matchMedia('(hover:hover)').matches)return;
