@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lucas Nguyen · Digital Creative, Art &amp; Video</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=Cinzel:wght@700;900&family=Cormorant+Garamond:ital,wght@1,500&display=swap">
 <style>
 /* VOICE occasion-bold but professional: a modern creative studio site for one multi-skilled marketer
    IDEA a showreel + service menu: work grouped by skill, ranked strongest first, proof beside every claim
@@ -431,6 +431,69 @@ body.cc .stage{cursor:none}
 .play .hud{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;margin-top:14px;font-size:14px;color:var(--mute)}
 .play .hud b{font-family:"Inter Tight",sans-serif;font-size:22px;color:var(--ink);margin-left:6px}
 .play .hud .btn{padding:9px 18px}
+/* GOTGAN concept film page */
+.gg{--e:#F26A1B;--g:#FFD98A;--c:#F3E9D8;--p:#5E8C3A;--k:#120c08;background:radial-gradient(1200px 600px at 50% -10%,#3a1a08 0,transparent 60%),var(--k);color:var(--c);overflow:hidden}
+.gg .w{position:relative}
+.gg .ser{font-family:Cinzel,serif;font-weight:900;letter-spacing:.04em}
+.gg .it{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500}
+.gg-hero{position:relative;min-height:min(92vh,860px);display:grid;place-items:end start;isolation:isolate}
+.gg-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(1.05)}
+.gg-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,12,8,.25),rgba(18,12,8,.15) 40%,var(--k) 96%)}
+.gg-hero .in{padding:0 max(4vw,16px) clamp(40px,7vw,90px);max-width:1100px}
+.gg-hero .back{color:var(--g);display:inline-block}
+.gg-kick{display:flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--g);margin:22px 0 10px}
+.gg-kick:before{content:"";width:28px;height:1px;background:var(--g)}
+.gg-hero h1{font-family:Cinzel,serif;font-weight:900;font-size:clamp(44px,8vw,118px);line-height:.95;margin:0;letter-spacing:.02em;background:linear-gradient(180deg,#FFF6DF 0,#FFD98A 40%,#F9962B 70%,#E8541A);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(255,140,30,.45))}
+.gg-hero p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2.6vw,32px);color:#FFE7B8;max-width:36ch;margin:14px 0 0;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.gg-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.gg-meta span{font-size:13px;padding:6px 12px;border:1px solid rgba(255,217,138,.35);border-radius:99px;color:var(--c);background:rgba(18,12,8,.45);backdrop-filter:blur(6px)}
+.gg-emb{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.gg-emb i{position:absolute;bottom:-10px;width:5px;height:5px;border-radius:50%;background:radial-gradient(circle,#fff3c0,#ffb040 45%,transparent 70%);animation:ggr linear infinite;opacity:0}
+@keyframes ggr{0%{transform:translate(0,0);opacity:0}10%{opacity:1}100%{transform:translate(var(--dx),-105vh);opacity:0}}
+.gg-sec{padding:clamp(56px,8vw,110px) max(4vw,16px);position:relative;z-index:1}
+.gg-sec h2{font-family:Cinzel,serif;font-weight:900;font-size:clamp(28px,4vw,52px);line-height:1.05;margin:0 0 18px;color:var(--c)}
+.gg-sec h2 em{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;color:var(--e);letter-spacing:0}
+.gg-lbl{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--e);margin-bottom:14px;display:block}
+.gg-film{max-width:1200px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,217,138,.18),0 40px 90px -30px rgba(242,106,27,.45)}
+.gg-film video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.gg-cap{text-align:center;color:#c9b9a3;font-size:14px;margin-top:14px}
+.gg-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1200px;margin:0 auto}
+.gg-two p{color:#e2d5c2;font-size:17px;line-height:1.75}
+.gg .gg-two .gg-quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,3.2vw,40px);line-height:1.2;color:var(--g);border-left:2px solid var(--e);padding-left:20px;margin:24px 0}
+.gg-img{border-radius:16px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.8)}
+.gg-img img{display:block;width:100%}
+.gg-path{max-width:1240px;margin:0 auto;position:relative}
+.gg-path svg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.gg-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,30px);position:relative;z-index:1}
+.gg-steps li{background:rgba(30,20,12,.85);border:1px solid rgba(255,217,138,.16);border-radius:14px;overflow:hidden;transition:transform .35s,border-color .35s}
+.gg-steps li:hover{transform:translateY(-6px);border-color:var(--e)}
+.gg-steps img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gg-steps div{padding:14px 16px 18px}
+.gg-steps b{font-family:Cinzel,serif;font-size:13px;letter-spacing:.14em;color:var(--g);display:block}
+.gg-steps span{display:block;font-size:14.5px;color:#d8cab5;margin-top:6px;line-height:1.5}
+.gg-steps small{font-family:Cinzel,serif;color:var(--e);font-size:22px;font-weight:900;float:right;line-height:1}
+.gg-twist{background:linear-gradient(180deg,transparent,rgba(94,140,58,.10) 30%,rgba(94,140,58,.10) 70%,transparent)}
+.gg-big{font-family:Cinzel,serif;font-weight:900;font-size:clamp(34px,6vw,84px);line-height:1;text-align:center;margin:0 auto 26px;max-width:16ch;color:var(--c)}
+.gg-big span{color:var(--e)}
+.gg-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1200px;margin:34px auto 0}
+.gg-card{border:1px solid rgba(255,217,138,.18);border-radius:16px;padding:24px;background:rgba(30,20,12,.6)}
+.gg-card h3{font-family:Cinzel,serif;font-size:17px;letter-spacing:.08em;color:var(--g);margin:0 0 10px}
+.gg-card p{margin:0;color:#d8cab5;font-size:15px;line-height:1.65}
+.gg-sw{display:flex;gap:10px;margin-top:14px}
+.gg-sw i{flex:1;height:54px;border-radius:10px;position:relative}
+.gg-sw i:after{content:attr(data-h);position:absolute;bottom:-20px;left:0;font:11px/1 Inter,sans-serif;color:#b8a891;font-style:normal}
+.gg-type{font-family:Cinzel,serif;font-weight:900;font-size:40px;color:var(--g);line-height:1}
+.gg-type+.it{font-size:22px;color:var(--c)}
+.gg-tr{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gg-tr li{display:flex;gap:12px;font-size:14.5px;color:#d8cab5}
+.gg-tr li b{color:var(--e);font-family:Cinzel,serif;min-width:22px}
+.gg-roles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:900px;margin:26px auto 0}
+.gg-roles span{font-family:Cinzel,serif;font-size:13px;letter-spacing:.12em;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,217,138,.3);color:var(--g)}
+.gg .pn a{color:var(--c)}
+.gg-note{max-width:760px;margin:30px auto 0;text-align:center;color:#a9977f;font-size:13.5px}
+.case .im.ggc{background:#120c08;position:relative}
+@media (max-width:900px){.gg-two,.gg-grid3{grid-template-columns:1fr}.gg-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.gg-path svg{display:none}}
+@media (prefers-reduced-motion:reduce){.gg-emb{display:none}}
 </style>
 </head>
 <body>
@@ -477,8 +540,8 @@ body.cc .stage{cursor:none}
 
 <section class="sec" id="cases" style="background:var(--blush)">
  <div class="w">
-  <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Six areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
-  <div class="cases"><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#12301d,#1f8a45 55%,var(--acc));color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
+  <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Seven areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
+  <div class="cases"><a class="case wd" href="#gotgan"><div class="im ggc"><img loading="lazy" decoding="async" src="gg/poster.webp" alt="GOTGAN concept film title card"></div><div class="bd"><span class="lb">Concept film · Story &amp; art direction</span><h3>A farm-to-table story told in 33 seconds.</h3><div class="ms"><div><b>8</b><span>scenes, one flame</span></div><div><b>7</b><span>designed transitions</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#video"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#12301d,#1f8a45 55%,var(--acc));color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
    <div class="cv"><p>Want the full picture? I'll send my CV and references.</p><button class="btn" type="button" data-contact data-msg="Hi Lucas, could you send me your CV? We're hiring for ">Request my CV</button></div>
  </div>
 </section>
@@ -570,7 +633,90 @@ body.cc .stage{cursor:none}
   <div class="grid"><figure class="f rv"><video controls preload="none" playsinline poster="vid/so1.webp" src="vid/so1.mp4"></video><figcaption>In-stadium animation, 30 s · S.O Casual, 2024</figcaption></figure><figure class="f rv"><video controls preload="none" playsinline loop muted poster="vid/so2.webp" src="vid/so2.mp4"></video><figcaption>Outfield wall graphic, 1000 × 216 px</figcaption></figure></div>
   <div class="credits"><div><b>Little Hope · House of Ashes</b><span>Supermassive Games, via Sparx</span></div><div><b>Core</b><span>Manticore Games, via Sparx</span></div><div><b>Trung Trac Run</b><span>Built and published solo in Unity, MLF Studio</span></div><div><b>Van Tich Chibi</b><span>Characters and animation, MLF Studio</span></div></div>
  </div></article>
-<div class="pn"><a href="#ecommerce"><small>← Previous</small><b>Shopify & e-commerce</b></a><a class="nx" href="#design"><small>Next →</small><b>Banners, print & photography</b></a></div></main>
+<div class="pn"><a href="#ecommerce"><small>← Previous</small><b>Shopify & e-commerce</b></a><a class="nx" href="#gotgan"><small>Next →</small><b>GOTGAN concept film</b></a></div></main>
+</div>
+<div data-view="gotgan" hidden class="gg">
+<header class="gg-hero">
+ <video autoplay muted loop playsinline preload="metadata" poster="gg/poster.webp" src="gg/loop.mp4" aria-hidden="true"></video>
+ <div class="gg-emb" id="ggEmb"></div>
+ <div class="in">
+  <a class="back" href="#cases">← All case studies</a>
+  <div class="gg-kick">Concept film · Self-initiated</div>
+  <h1>GOTGAN</h1>
+  <p>From pasture to fire. A 33-second story about where a Korean BBQ wrap really begins.</p>
+  <div class="gg-meta"><span>Concept &amp; story</span><span>Art direction</span><span>Storyboard</span><span>Edit &amp; transitions</span><span>Sound design</span><span>Title design</span></div>
+ </div>
+</header>
+
+<section class="gg-sec" style="padding-top:20px">
+ <div class="gg-film"><video controls preload="none" playsinline poster="gg/poster.webp" src="gg/gotgan.mp4"></video></div>
+ <p class="gg-cap">GOTGAN Korean BBQ is a fictional brand I created for this concept. Turn the sound on: half the story is in the sizzle.</p>
+</section>
+
+<section class="gg-sec">
+ <div class="gg-two">
+  <div>
+   <span class="gg-lbl">01 · The spark</span>
+   <h2>Most BBQ ads show the grill. <em>I wanted to show the journey.</em></h2>
+   <p>Every Korean BBQ spot sells the same moment: meat hits the grill, smoke rises, cut to logo. It looks good and nobody remembers it. I started from a different question: what if the audience followed the food from the field to their own table, and only realised at the very end that they were the destination?</p>
+   <p class="gg-quote">"The fire follows the food."</p>
+   <p>One tiny farmer and one brass lantern became the thread. The flame he carries at dawn is the same flame that lights the coals in the kitchen, so every scene is connected by something the eye can track.</p>
+  </div>
+  <div class="gg-img"><img loading="lazy" decoding="async" src="gg/valley.webp" alt="Miniature lettuce valley at golden hour with a lettuce-wrapped grilled beef roll and tiny farmers holding lanterns"></div>
+ </div>
+</section>
+
+<section class="gg-sec">
+ <div style="max-width:1240px;margin:0 auto 34px"><span class="gg-lbl">02 · The story, beat by beat</span><h2>Eight scenes. <em>One flame.</em></h2>
+ <p style="color:#d8cab5;max-width:62ch">I wrote and boarded the film as a journey you can trace with your finger: field, river, kitchen, fire, table. Each beat hands a clear object to the next one, so the story moves without a single word of voiceover.</p></div>
+ <div class="gg-path">
+  <svg viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M20 130 C250 60 400 220 520 140 S820 40 980 150 L980 160 C760 330 300 260 30 430 S600 560 980 470" fill="none" stroke="#F26A1B" stroke-opacity=".35" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/></svg>
+  <ol class="gg-steps">
+   <li><img loading="lazy" decoding="async" src="gg/f1.webp" alt="Tiny farmer with a lantern in a lettuce field at dawn"><div><small>1</small><b>DAWN</b><span>A farmer and his lantern pick the first leaf. Warm, quiet, honest.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f2.webp" alt="Farmers lay marbled beef onto a lettuce-leaf boat"><div><small>2</small><b>HARVEST</b><span>The leaf becomes a boat. Beef and lantern go on board.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f3.webp" alt="Lettuce-leaf boat floating down an amber sauce stream"><div><small>3</small><b>RIVER</b><span>A stream of amber sauce carries it toward the kitchen light.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f4.webp" alt="Chef slicing marbled beef in a miniature kitchen"><div><small>4</small><b>KITCHEN</b><span>The boat docks. The chef slices. Craft meets ingredient.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f5.webp" alt="Farmer lights the charcoal with his lantern"><div><small>5</small><b>FIRE</b><span>The farmer's flame lights the coals. The thread pays off.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f6.webp" alt="Beef searing on a charcoal grill"><div><small>6</small><b>GRILL</b><span>Sizzle, smoke, caramelised edges. The appetite beat.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f7.webp" alt="Macro of a green lettuce leaf wrapped around steaming beef"><div><small>7</small><b>WRAP</b><span>The camera follows the curl of the leaf around the meat.</span></div></li>
+   <li><img loading="lazy" decoding="async" src="gg/f8.webp" alt="The miniature world revealed on a real restaurant table, chopsticks lifting the wrap"><div><small>8</small><b>TABLE</b><span>Pull back: the whole world was sitting on your table.</span></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="gg-sec gg-twist">
+ <span class="gg-lbl" style="text-align:center">03 · The twist</span>
+ <p class="gg-big">The valley was <span>on your table</span> all along.</p>
+ <div class="gg-grid3">
+  <div class="gg-card"><h3>Curiosity first</h3><p>The tilt-shift miniature world makes people lean in within the first two seconds. Small things feel precious, and precious food feels worth the trip.</p></div>
+  <div class="gg-card"><h3>Appetite in the middle</h3><p>Steam, glistening juices and a loud sizzle land exactly at the midpoint, when attention usually drops. The sound does as much selling as the picture.</p></div>
+  <div class="gg-card"><h3>Payoff at the end</h3><p>The scale reveal turns a pretty sequence into a story with a punchline: the farm-to-table promise ends with real chopsticks lifting the wrap. Viewers want to rewatch to catch it.</p></div>
+ </div>
+</section>
+
+<section class="gg-sec">
+ <div style="max-width:1200px;margin:0 auto"><span class="gg-lbl">04 · Craft</span><h2>Designed like a brand, <em>cut like a trailer.</em></h2></div>
+ <div class="gg-grid3">
+  <div class="gg-card"><h3>Palette</h3><p>Golden-hour light, pasture green and ember orange. Warm everywhere the food is, cool nowhere.</p>
+   <div class="gg-sw"><i style="background:#141414" data-h="#141414"></i><i style="background:#5E8C3A" data-h="#5E8C3A"></i><i style="background:#F3E9D8" data-h="#F3E9D8"></i><i style="background:#FFD98A" data-h="#FFD98A"></i><i style="background:#F26A1B" data-h="#F26A1B"></i></div><div style="height:18px"></div></div>
+  <div class="gg-card"><h3>Type &amp; title</h3><div class="gg-type">GOTGAN</div><div class="it">From pasture to fire.</div><p style="margin-top:12px">A carved Roman serif for heritage, an italic for warmth. In the end card, embers rise from the food and gather into the letters before they ignite.</p></div>
+  <div class="gg-card"><h3>Transitions with a reason</h3><ul class="gg-tr"><li><b>1</b>A lettuce leaf sweeps across the lens</li><li><b>2</b>Whip-pans that follow the current</li><li><b>3</b>The lantern blooms into kitchen light</li><li><b>4</b>The coals flare to white</li><li><b>5</b>Grill smoke wipes to the wrap</li><li><b>6</b>A vertical whip lifts us to the table</li></ul></div>
+ </div>
+ <div class="gg-two" style="margin-top:56px">
+  <div class="gg-img"><img loading="lazy" decoding="async" src="gg/transitions.webp" alt="Before, during and after frames of each of the seven transitions"></div>
+  <div><span class="gg-lbl">Sound design</span><h2 style="font-size:clamp(24px,3vw,38px)">Layered so you can <em>hear the journey.</em></h2>
+   <p>Birdsong and a trickling stream at the farm, knife strokes in the kitchen, a fire gasp when the lantern touches the coals, a long sizzle under the grill and the wrap, a crisp bite as the title lands and a shimmer when the logo ignites. An acoustic folk track ties it together and every whoosh is timed to a cut.</p></div>
+ </div>
+</section>
+
+<section class="gg-sec" style="text-align:center">
+ <span class="gg-lbl">05 · What I did</span>
+ <h2>One person, <em>idea to final mix.</em></h2>
+ <p style="color:#d8cab5;max-width:60ch;margin:0 auto">I developed the brand, the concept and the story, wrote the script, designed every storyboard frame and the look of each scene, then edited, designed the transitions and title, and mixed the sound.</p>
+ <div class="gg-roles"><span>Brand concept</span><span>Script</span><span>Storyboard</span><span>Art direction</span><span>Editing</span><span>Motion &amp; title</span><span>Sound design</span></div>
+ <p class="gg-note">Self-initiated concept. GOTGAN is a fictional brand and is not affiliated with any restaurant.</p>
+</section>
+<main class="w"><div class="pn"><a href="#video"><small>← Previous</small><b>Short-form video, direction & motion</b></a><a class="nx" href="#design"><small>Next →</small><b>Banners, print & photography</b></a></div></main>
 </div>
 <div data-view="design" hidden>
 <div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Design & photography</p><h1 data-split>Every banner, every shoot.</h1><p>Campaign graphics, web banners and print, plus a studio model shoot I styled, lit and shot myself.</p></div>
@@ -612,7 +758,7 @@ body.cc .stage{cursor:none}
   <figure class="rv"><img loading="lazy" decoding="async" src="img/pp8.webp" alt="Hammered rose-gold cuff"></figure>
   <figure class="rv"><img loading="lazy" decoding="async" src="img/pp7.webp" alt="Two-tone chain bracelet"></figure>
  </div><p class="cap">Catalogue product shots</p></div></article>
-<div class="pn"><a href="#video"><small>← Previous</small><b>Short-form video, direction & motion</b></a><a class="nx" href="#social"><small>Next →</small><b>Social media, creators & paid social</b></a></div></main>
+<div class="pn"><a href="#gotgan"><small>← Previous</small><b>GOTGAN concept film</b></a><a class="nx" href="#social"><small>Next →</small><b>Social media, creators & paid social</b></a></div></main>
 </div>
 <div data-view="social" hidden>
 <div class="w vhead"><a class="back" href="#cases">← All case studies</a><p class="kick" style="margin-top:22px">Social, creators & ads</p><h1 data-split>Channels, creators and small-budget ads.</h1><p>Running Instagram and Facebook, a creator program, an event booth, and Meta and TikTok ads on a tight budget.</p></div>
@@ -749,7 +895,8 @@ document.getElementById('idx').innerHTML=skills.map((s,i)=>'<li><a href="#'+PG[s
 for(const el of document.querySelectorAll('.lvl[data-l]'))el.innerHTML=dots(+el.dataset.l);
 skills.forEach((s,i)=>{const n=document.querySelector('#'+s[0]+' .n');n.insertAdjacentHTML('afterbegin','<span>#'+(i+1)+'</span>')});
 
-const VIEWS=['ecommerce','video','design','social','paid','product'];
+const VIEWS=['ecommerce','video','design','social','paid','product','gotgan'];
+{const b=document.getElementById('ggEmb');if(b)for(let i=0;i<26;i++){const e=document.createElement('i');e.style.left=(Math.random()*100)+'%';e.style.setProperty('--dx',(Math.random()*120-60)+'px');e.style.animationDuration=(6+Math.random()*8)+'s';e.style.animationDelay=(-Math.random()*12)+'s';const z=2+Math.random()*5;e.style.width=e.style.height=z+'px';b.appendChild(e)}}
 const route=()=>{const h=decodeURIComponent(location.hash.slice(1));const v=VIEWS.includes(h)?h:'home';
  for(const el of document.querySelectorAll('[data-view]'))el.hidden=el.dataset.view!==v;
  if(v!=='home'){window.scrollTo(0,0)}else if(h){const t=document.getElementById(h);if(t)requestAnimationFrame(()=>t.scrollIntoView())}
