@@ -511,22 +511,22 @@ body.cc .stage{cursor:none}
 @keyframes aWig{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-10deg)}85%{transform:rotate(8deg)}}
 @keyframes aDraw{50%{transform:translate(2px,-2px) rotate(-12deg)}}@keyframes aClap{0%,55%,100%{transform:rotate(0)}70%{transform:rotate(-22deg)}}
 @keyframes aBar{50%{transform:scaleY(.45)}}@keyframes aBlink{50%{opacity:.25}}
-/* hero idea game */
-.sparks{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
-.spark{position:absolute;left:0;top:0;width:48px;height:48px;margin:-24px 0 0 -24px;padding:0;border:0;background:none;pointer-events:auto;cursor:pointer;opacity:0;transition:opacity .5s;will-change:transform}
-.spark i{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;padding:11px;color:var(--c);background:color-mix(in srgb,var(--c) 18%,#07120b);box-shadow:0 0 0 1.5px var(--c),0 8px 26px -8px var(--c)}
-.spark svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.spark .fl{fill:currentColor;stroke:none}
-.spark:hover i{transform:scale(1.12)}
-.spark.pop i{animation:skPop .45s ease-out forwards}
-@keyframes skPop{to{transform:scale(1.9);opacity:0}}
-.sk-lab{position:absolute;left:0;top:0;z-index:5;pointer-events:none;font:700 13px/1 Inter,sans-serif;color:var(--c);white-space:nowrap;animation:skUp .9s ease-out forwards}
-@keyframes skUp{from{opacity:1}to{opacity:0;translate:0 -36px}}
-.cfb{position:absolute;left:0;top:0;width:8px;height:12px;border-radius:2px;z-index:5;pointer-events:none;animation:cfb 1.3s cubic-bezier(.2,.7,.3,1) forwards}
-@keyframes cfb{to{translate:var(--dx) var(--dy);rotate:600deg;opacity:0}}
-.sk-hud b{color:var(--acc);font-weight:700}
-.sk-win{text-align:center;margin:6px 0 0;font-weight:600;color:var(--ink)}.sk-win a{color:var(--acc)}
+
 @media(prefers-reduced-motion:reduce){.aic svg,.aic rect,.aic .top{animation:none!important}}
+
+/* rotating work areas */
+.stats.areas{grid-template-columns:minmax(0,1fr)}
+.ar{position:relative;display:block;height:1.15em;overflow:hidden;font-family:"Inter Tight",sans-serif;font-size:clamp(28px,3.4vw,46px);font-weight:600;letter-spacing:-.03em;line-height:1.15;text-decoration:none;color:var(--c,var(--acc))}
+.stats .ar span{position:absolute;left:0;top:0;white-space:nowrap;font-size:inherit;color:inherit;margin:0;line-height:inherit;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.ar span.out{transform:translateY(-100%);opacity:0}.ar span.in{transform:translateY(100%);opacity:0}
+.arl{font-size:13.5px;color:var(--mute);display:block;margin-top:6px}.arl b{color:var(--ink);font-weight:600}
+/* Pix's night run */
+.run{position:relative;margin-top:clamp(28px,4vw,48px);border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0b1d22;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.run canvas{display:block;width:100%;height:220px;touch-action:manipulation;cursor:pointer}
+.run-hud{position:absolute;top:12px;right:16px;display:flex;gap:16px;font-size:13px;color:#e9e3cf;text-shadow:0 1px 6px rgba(0,0,0,.5);pointer-events:none}
+.run-hud b{font-family:"Inter Tight",sans-serif;font-size:17px;margin-left:4px;color:#ffd98a}
+.run-t{position:absolute;left:16px;top:12px;font-size:13px;color:#e9e3cf;pointer-events:none;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+@media(max-width:700px){.run canvas{height:190px}.run-t{display:none}}
 </style>
 </head>
 <body>
@@ -537,9 +537,8 @@ body.cc .stage{cursor:none}
 <header class="hero" id="top">
  <div class="w">
   <div class="top">
-   <div class="stage" id="stage"><h1 data-hero class="nm5"><span class="ln"><span>Lucas</span></span><span class="ln"><span>Nguyen</span></span></h1><canvas id="bot" aria-label="A translucent chrome shape that morphs into icons of my creative work (play button, camera, clapperboard, pen nib, heart, sparkle) as you move around it; drag to spin"></canvas><span class="bottip" id="bottip"></span><span class="corner cl">Digital creative · Art · Video</span><span class="corner cr">Toronto</span><div class="sparks" id="sparks" aria-hidden="true"></div></div>
-   <p class="hint"><span class="sk-hud">Catch the ideas that fly out <b id="sk-n">0</b>/6</span> · tap the shape for more · hover to morph</p>
-   <p class="sk-win" id="sk-win" hidden>All six caught. <a href="#cases">See the work behind them →</a></p>
+   <div class="stage" id="stage"><h1 data-hero class="nm5"><span class="ln"><span>Lucas</span></span><span class="ln"><span>Nguyen</span></span></h1><canvas id="bot" aria-label="A translucent chrome shape that morphs into icons of my creative work (play button, camera, clapperboard, pen nib, heart, sparkle) as you move around it; drag to spin"></canvas><span class="bottip" id="bottip"></span><span class="corner cl">Digital creative · Art · Video</span><span class="corner cr">Toronto</span></div>
+   <p class="hint">Move your cursor around the shape to see what I make · drag to spin</p>
   </div>
   <div class="sub">
    <div>
@@ -547,12 +546,10 @@ body.cc .stage{cursor:none}
     <p class="lead">I plan, shoot, edit and ship. Creative production across short-form video, motion and 3D, media design, photography and product prototypes. Digital creative, art and video roles in the GTA.</p>
     <div class="cta"><button class="btn" type="button" data-contact>Get in touch</button><a class="btn o" href="#cases">View work</a></div>
    </div>
-   <div class="stats">
-    <div><strong>30 s</strong><span>in-stadium 3D animation</span></div>
-    <div><strong>118×96 in</strong><span>event backdrop designed</span></div>
-   </div>
+   <div class="stats areas"><div><a class="ar" id="ar" href="#video"><span>Short-form video</span></a><span class="arl">What I make · <b id="ar-i">1</b>/<b id="ar-n">8</b> · tap to see it</span></div></div>
   </div>
  </div>
+ <div class="w"><div class="run" id="run"><canvas id="runc" aria-label="Pix's night run, a small game: help Pix, a little forest spirit with a camera, jump over mushrooms and stones and collect film rolls, stars and hearts. Tap, click or press Space to jump."></canvas><span class="run-t">Pix's night run · collect ideas for the next shoot</span><div class="run-hud"><span>Ideas<b id="run-s">0</b></span><span>Best<b id="run-b">0</b></span></div></div></div>
  <div class="band"><small>Worked with</small><div class="vp"><div class="tr" data-mq="1"><span>Jadejuri</span><span>Wizy</span><span>Supermassive Games</span><span>Manticore Games</span><span>Sparx · Virtuos</span><span>S.O Casual</span><span>MLF Studio</span></div></div></div>
 </header>
 
@@ -575,7 +572,7 @@ body.cc .stage{cursor:none}
 <section class="sec" id="cases" style="background:var(--blush)">
  <div class="w">
   <div class="intro"><div><p class="kick">Case studies</p><h2 class="big" data-split>Selected work, with the numbers.</h2></div><p>Seven areas, each on its own page with the full story, deliverables and media. Click any image there to enlarge.</p></div>
-  <div class="cases"><a class="case wd" href="#gotgan" style="--c:#ff7a59" data-ic="clap"><div class="im ggc"><img loading="lazy" decoding="async" src="gg/poster.webp" alt="GOTGAN concept film title card"></div><div class="bd"><span class="lb">Concept film · Story &amp; art direction</span><h3>A farm-to-table story told in 33 seconds.</h3><div class="ms"><div><b>8</b><span>scenes, one flame</span></div><div><b>7</b><span>designed transitions</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#video" style="--c:#ff7a59" data-ic="play"><div class="im"><img loading="lazy" decoding="async" src="vid/jj1.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design" style="--c:#ffd166" data-ic="pen"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product" style="--c:#a78bfa" data-ic="layout"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social" style="--c:#ff6fb5" data-ic="heart"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce" style="--c:#6ee7a8" data-ic="bag"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid" style="--c:#5cc8ff" data-ic="chart"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#0d2233,#1d5f86 55%,#5cc8ff);color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
+  <div class="cases"><a class="case wd" href="#gotgan" style="--c:#ff7a59" data-ic="clap"><div class="im ggc"><img loading="lazy" decoding="async" src="gg/poster.webp" alt="GOTGAN concept film title card"></div><div class="bd"><span class="lb">Concept film · Story &amp; art direction</span><h3>A farm-to-table story told in 33 seconds.</h3><div class="ms"><div><b>8</b><span>scenes, one flame</span></div><div><b>7</b><span>designed transitions</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#video" style="--c:#ff7a59" data-ic="play"><div class="im"><img loading="lazy" decoding="async" src="vid/vietexpo.webp" alt=""></div><div class="bd"><span class="lb">Video & creative direction</span><h3>Directed, shot and cut by me.</h3><span class="go">View case study →</span></div></a><a class="case " href="#design" style="--c:#ffd166" data-ic="pen"><div class="im"><img loading="lazy" decoding="async" src="img/ed1.webp" alt=""></div><div class="bd"><span class="lb">Design & photography</span><h3>Every banner, every shoot.</h3><div class="ms"><div><b>1</b><span>studio shoot</span></div><div><b>Print</b><span>event backdrop &amp; brochures</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#product" style="--c:#a78bfa" data-ic="layout"><div class="im"><img loading="lazy" decoding="async" src="img/proto_bk.webp" alt=""></div><div class="bd"><span class="lb">Product prototyping</span><h3>A software product, prototyped by me.</h3><div class="ms"><div><b>2</b><span>prototypes</span></div><div><b>V14</b><span>app iterations</span></div></div><span class="go">View case study →</span></div></a><a class="case " href="#social" style="--c:#ff6fb5" data-ic="heart"><div class="im"><img loading="lazy" decoding="async" src="img/soc3.webp" alt=""></div><div class="bd"><span class="lb">Social, creators & ads</span><h3>Channels, creators and small-budget ads.</h3><div class="ms"><div><b>7–8</b><span>creators</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#ecommerce" style="--c:#6ee7a8" data-ic="bag"><div class="im"><img loading="lazy" decoding="async" src="img/shop1.webp" alt=""></div><div class="bd"><span class="lb">E-commerce & email</span><h3>A store built and run by one person.</h3><div class="ms"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div></div><span class="go">View case study →</span></div></a><a class="case wd" href="#paid" style="--c:#5cc8ff" data-ic="chart"><div class="im" style="display:grid;place-content:center;background:linear-gradient(135deg,#0d2233,#1d5f86 55%,#5cc8ff);color:#fff;text-align:center"><b style="font-family:'Inter Tight',sans-serif;font-size:clamp(44px,6vw,76px);line-height:1">+96%</b><span style="font-size:14px;opacity:.85">revenue · 9,024 leads · 345 campaigns</span></div><div class="bd"><span class="lb">Paid media</span><h3>Ad spend that turns into leads.</h3><div class="ms"><div><b>9,024</b><span>Meta leads</span></div><div><b>CA$3.8</b><span>best cost / lead</span></div></div><span class="go">View case study →</span></div></a></div>
    <div class="cv"><p>Want the full picture? I'll send my CV and references.</p><button class="btn" type="button" data-contact data-msg="Hi Lucas, could you send me your CV? We're hiring for ">Request my CV</button></div>
  </div>
 </section>
@@ -584,7 +581,7 @@ body.cc .stage{cursor:none}
  <div class="w">
   <div class="intro"><div><p class="kick">Experience</p><h2 class="big" data-split>Small teams, full ownership.</h2></div><p>Newest first, with what each role delivered.</p></div>
   <div class="tl" id="tl"><div class="bar" id="bar"></div>
-   <div class="job"><div class="when">Oct 2026 – now</div><div><h3>Wizy<small>Project Manager</small></h3><p>Lead the salon software product and built its prototypes; design event print.</p><div class="out"><div><b>2</b><span>prototypes</span></div><div><b>118×96 in</b><span>backdrop</span></div></div><div class="tags"><span>Product</span><span>Print</span></div></div></div>
+   <div class="job"><div class="when">Oct 2026 – now</div><div><h3>Wizy<small>Project Manager</small></h3><p>Lead the salon software product and built its prototypes; design event print.</p><div class="out"><div><b>2</b><span>prototypes</span></div><div><b>Print</b><span>event backdrop &amp; brochures</span></div></div><div class="tags"><span>Product</span><span>Print</span></div></div></div>
    <div class="job"><div class="when">Nov 2024 – Aug 2026</div><div><h3>Jadejuri<small>Digital Marketing Specialist · sole marketer</small></h3><p>Shot and edited Reels and TikToks, ran Instagram and Facebook, worked with creators, designed banners and took the photos. Also built and ran the Shopify store, email flows and ads.</p><div class="out"><div><b>200+</b><span>listings</span></div><div><b>6</b><span>email flows</span></div><div><b>~200K</b><span>Reel views</span></div></div><div class="tags"><span>Shopify</span><span>Klaviyo</span><span>Meta Ads</span><span>TikTok Ads</span><span>Photography</span></div></div></div>
    <div class="job"><div class="when">Jun – Sep 2024</div><div><h3>S.O Casual Inc.<small>Video Motion Designer Intern · Milton, ON</small></h3><p>Short-form promo videos and digital ads with motion graphics and VFX.</p><div class="tags"><span>After Effects</span><span>Photoshop</span></div></div></div>
    <div class="job"><div class="when">Nov 2019 – Nov 2021</div><div><h3>Sparx, a Virtuos studio<small>Design Integrator → Technical Designer</small></h3><p>Implementation on Supermassive Games' Little Hope and House of Ashes and Manticore Games' Core.</p><div class="out"><div><b>3</b><span>shipped titles</span></div></div><div class="tags"><span>Unreal Engine</span><span>Documentation</span></div></div></div>
@@ -650,7 +647,7 @@ body.cc .stage{cursor:none}
   <figure class="rv"><video controls preload="none" playsinline poster="vid/jj4.webp" src="vid/jj4.mp4"></video></figure>
   <figure class="rv"><video controls preload="none" playsinline poster="vid/jj5.webp" src="vid/jj5.mp4"></video></figure>
   <figure class="rv"><video controls preload="none" playsinline poster="vid/vietexpo.webp" src="vid/vietexpo.mp4"></video><figcaption>VietExpo 2026 teaser, 46 s · filmed by me</figcaption></figure>
- </div><p class="cap">Jadejuri Reels and TikToks I filmed and edited: "How she styles jewelry", "The girl in the city", street outfit interviews, a free-earrings campaign and a photoshoot behind-the-scenes.</p></article> <article class="ch" id="s5"><div class="side">
+ </div><p class="cap">Jadejuri Reels and TikToks I filmed and edited: "How she styles jewelry" parts 3 and 4, "The girl in the city", a free-earrings campaign and a Black Friday ad.</p></article> <article class="ch" id="s5"><div class="side">
   <div class="n">Motion graphics &amp; 3D<span class="lvl" data-l="4"></span></div>
   <h2 data-split>Stadium-size motion graphics.</h2>
   <p class="desc">As a Video Motion Designer intern at S.O Casual I animated a 3D baseball in Blender and composited it in After Effects for a Wisconsin Lottery × Milwaukee Brewers in-stadium package: a 30-second animation plus outfield-wall, LED-ribbon, leaderboard and TV-sidebar graphics delivered to the stadium display specs. Before marketing I spent nearly three years in game studios.</p>
@@ -765,7 +762,7 @@ body.cc .stage{cursor:none}
 <main class="w"> <article class="ch" id="s3"><div class="side">
   <div class="n">Banner, campaign &amp; print design<span class="lvl" data-l="4"></span></div>
   <h2 data-split>Every banner and campaign graphic, plus print.</h2>
-  <p class="desc">Website hero banners, social posts, ads and reel covers for Valentine's Day, Black Friday, holiday and grand-opening offers at Jadejuri. At Wizy, a 118 × 96 in event backdrop and A4 bifold brochures ready for the print vendor.</p>
+  <p class="desc">Website hero banners, social posts, ads and reel covers for Valentine's Day, Black Friday, holiday and grand-opening offers at Jadejuri. At Wizy, a large-format event backdrop and A4 bifold brochures ready for the print vendor.</p>
   <div class="tags"><span>Photoshop</span><span>Canva</span><span>Print prep</span></div>
  </div><div class="grid">
   <figure class="rv"><img loading="lazy" decoding="async" src="img/cam1.webp" alt="Free $50 earrings ad"></figure>
@@ -919,7 +916,7 @@ body.cc .stage{cursor:none}
 window.addEventListener('DOMContentLoaded',()=>{
 {
 const skills=[
- ['s2','Short-form video & creative direction',5,'vid/jj1.webp'],
+ ['s2','Short-form video & creative direction',5,'vid/vietexpo.webp'],
  ['s5','Motion graphics & 3D',4,'vid/so1.webp'],
  ['s3','Banner, campaign & print design',4,'img/cam1.webp'],
  ['s4','Product & model photography',4,'img/ed2.webp'],
@@ -1164,39 +1161,103 @@ const ic=k=>'<span class="aic aic-'+k+'"><svg viewBox="0 0 24 24" aria-hidden="t
 document.querySelectorAll('.case[data-ic]').forEach(c=>{const l=c.querySelector('.lb');if(l)l.insertAdjacentHTML('afterbegin',ic(c.dataset.ic))});
 const VI={gotgan:'clap',video:'play',design:'pen',product:'layout',social:'heart',ecommerce:'bag',paid:'chart'};
 for(const[k,v]of Object.entries(VI)){const h=document.querySelector('[data-view="'+k+'"] .vhead .kick');if(h)h.insertAdjacentHTML('afterbegin',ic(v))}
-/* hero idea game */
-const box=document.getElementById('sparks'),st=document.getElementById('stage');if(!box||!st)return;
+})();
+</script>
+<script>
+(()=>{
+/* rotating work areas */
+const A=[['Short-form video','#ff7a59','video'],['Motion & 3D','#a78bfa','video'],['Concept film','#ff7a59','gotgan'],['Photography','#ffd166','design'],['Design & print','#ffd166','design'],['Social & creators','#ff6fb5','social'],['Paid media','#5cc8ff','paid'],['E-commerce','#6ee7a8','ecommerce']];
+const ar=document.getElementById('ar');
+if(ar){const ii=document.getElementById('ar-i');document.getElementById('ar-n').textContent=A.length;let k=0;
+ const set=i=>{ar.style.setProperty('--c',A[i][1]);ar.href='#'+A[i][2];ii.textContent=i+1};set(0);
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(document.hidden)return;const old=ar.firstElementChild;k=(k+1)%A.length;
+  const n=document.createElement('span');n.textContent=A[k][0];n.className='in';old.classList.add('out');ar.appendChild(n);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('in')));set(k);setTimeout(()=>old.remove(),520)},2200)}
+/* Pix's night run */
+const cv=document.getElementById('runc');if(!cv)return;const x=cv.getContext('2d');
+const sE=document.getElementById('run-s'),bE=document.getElementById('run-b');
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const TY=[['Video','#ff7a59','play'],['Photo','#ffd166','cam'],['Motion','#a78bfa','clap'],['Design','#5cc8ff','pen'],['Social','#ff6fb5','heart'],['Idea','#6ee7a8','spark']];
-const got=new Set(),cnt=document.getElementById('sk-n'),win=document.getElementById('sk-win');
-let live=[],W=0,H=0,vis=true,last=0,next=1.2,raf=0;
-const size=()=>{W=st.clientWidth;H=st.clientHeight};size();new ResizeObserver(size).observe(st);
-const spawn=()=>{if(live.length>=5)return;const miss=TY.map((t,i)=>i).filter(i=>!got.has(i));
- const k=miss.length&&Math.random()<.65?miss[Math.random()*miss.length|0]:Math.random()*TY.length|0,[nm,c,svg]=TY[k];
- const el=document.createElement('button');el.type='button';el.tabIndex=-1;el.className='spark';el.style.setProperty('--c',c);
- el.innerHTML='<i><svg viewBox="0 0 24 24">'+SV[svg]+'</svg></i>';
- const a=Math.random()*Math.PI*2,v=RM?0:.07+Math.random()*.06;
- const o={el,k,x:.5+Math.cos(a)*.08,y:.5+Math.sin(a)*.08,vx:Math.cos(a)*v,vy:Math.sin(a)*v,age:0,life:7,ph:Math.random()*6,done:false};
- el.addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();grab(o)});
- box.appendChild(el);live.push(o);requestAnimationFrame(()=>el.style.opacity=1)};
-const grab=o=>{if(o.done)return;o.done=true;o.el.classList.add('pop');const [nm,c]=TY[o.k];
- const lb=document.createElement('span');lb.className='sk-lab';lb.style.setProperty('--c',c);lb.textContent='+1 '+nm;lb.style.transform='translate('+(o.x*W-16)+'px,'+(o.y*H-36)+'px)';box.appendChild(lb);setTimeout(()=>lb.remove(),900);
- setTimeout(()=>{o.el.remove();live=live.filter(x=>x!==o)},450);
- if(!got.has(o.k)){got.add(o.k);cnt.textContent=got.size;if(got.size===TY.length)party(o)}};
-const party=o=>{win.hidden=false;if(RM)return;for(let i=0;i<36;i++){const b=document.createElement('i');b.className='cfb';const a=Math.random()*Math.PI*2,r=120+Math.random()*220;
- b.style.background=TY[i%TY.length][1];b.style.transform='translate('+(o.x*W)+'px,'+(o.y*H)+'px)';b.style.setProperty('--dx',Math.cos(a)*r+'px');b.style.setProperty('--dy',Math.sin(a)*r+'px');box.appendChild(b);setTimeout(()=>b.remove(),1400)}};
-let dn=null;st.addEventListener('pointerdown',e=>{dn=[e.clientX,e.clientY]});
-st.addEventListener('pointerup',e=>{if(dn&&Math.hypot(e.clientX-dn[0],e.clientY-dn[1])<6){for(let i=0;i<3;i++)setTimeout(spawn,i*120)}dn=null});
-const tick=t=>{raf=0;if(!vis||document.hidden)return;const dt=Math.min(.05,(t-(last||t))/1000);last=t;
- next-=dt;if(next<=0){spawn();next=RM?3:1.5+Math.random()*.8}
- for(const o of live){if(o.done)continue;o.age+=dt;o.x+=o.vx*dt;o.y+=o.vy*dt+Math.sin(o.age*2+o.ph)*.0006;
-  if(o.x<.05||o.x>.95)o.vx*=-1;if(o.y<.06||o.y>.94)o.vy*=-1;
-  o.el.style.transform='translate('+(o.x*W)+'px,'+(o.y*H)+'px)';
-  if(o.age>o.life){o.done=true;o.el.style.opacity=0;setTimeout(()=>{o.el.remove();live=live.filter(x=>x!==o)},500)}}
- raf=requestAnimationFrame(tick)};
-const start=()=>{if(!raf&&vis&&!document.hidden){last=0;raf=requestAnimationFrame(tick)}};
-new IntersectionObserver(es=>{vis=es[0].isIntersecting;start()}).observe(st);
-document.addEventListener('visibilitychange',start);start();
+let best=+(localStorage.getItem('pixBest')||0);bE.textContent=best;
+let W=0,H=0,DPR=1,GY=0,layers=[],stars=[],vis=false,raf=0,last=0;
+const P={x:90,y:0,vy:0,j:0,t:0,sq:1};let st='idle',spd=0,score=0,objs=[],nextO=0,nextI=0,dist=0,msg=null,msgT=0;
+const LINES=['A new reel idea!','Golden hour, quick!','That shot is the cover.','Light is perfect.','Cut on the beat!','Saved to the moodboard.'];
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+const hill=(w,h,base,amp,f,col,seed)=>{const c=mk(w,h),g=c.getContext('2d');g.fillStyle=col;g.beginPath();g.moveTo(0,h);
+ for(let i=0;i<=w;i+=8){const y=base-amp*(Math.sin(i*f+seed)*.6+Math.sin(i*f*2.3+seed*2)*.25+Math.sin(i*f*.5+seed*3)*.15);g.lineTo(i,y)}g.lineTo(w,h);g.fill();
+ if(seed>2){g.fillStyle='rgba(255,217,138,.75)';for(let i=0;i<w;i+=180+((i*37)%90)){const y=base-amp*(Math.sin(i*f+seed)*.6+Math.sin(i*f*2.3+seed*2)*.25+Math.sin(i*f*.5+seed*3)*.15);g.fillRect(i,y+6,3,3)}}
+ return c};
+const size=()=>{const r=cv.getBoundingClientRect();DPR=Math.min(devicePixelRatio||1,1.5);W=r.width;H=r.height;cv.width=W*DPR|0;cv.height=H*DPR|0;x.setTransform(DPR,0,0,DPR,0,0);GY=H-38;P.x=Math.min(110,W*.16);if(st!=='run')P.y=GY;
+ const LW=Math.ceil(W)+400;layers=[{c:hill(LW,H,H*.55,30,.004,'#1c3d44',1),s:.15},{c:hill(LW,H,H*.68,24,.007,'#24493f',2.2),s:.35},{c:hill(LW,H,H*.8,16,.011,'#2c5642',3.4),s:.6}];
+ stars=Array.from({length:60},(_,i)=>({x:(i*97.3)%W,y:(i*41.7)%(H*.5),r:(i%3)*.4+.5,p:i}))};
+new ResizeObserver(size).observe(cv);size();
+const jump=()=>{if(st!=='run'){start();return}if(P.j<2){P.vy=P.j?-430:-520;P.j++;P.sq=.75}};
+const start=()=>{st='run';spd=240;score=0;objs=[];nextO=1.1;nextI=.6;dist=0;P.y=GY;P.vy=0;P.j=0;sE.textContent=0;msg=null;go()};
+cv.addEventListener('pointerdown',e=>{e.preventDefault();jump()});
+addEventListener('keydown',e=>{if(!vis)return;if(e.code==='Space'||e.key==='ArrowUp'){const t=e.target;if(t&&/INPUT|TEXTAREA|SELECT|BUTTON/.test(t.tagName))return;e.preventDefault();jump()}});
+const spawnO=()=>{const t=Math.random();objs.push(t<.5?{k:'mush',x:W+30,y:GY,w:28,h:26}:t<.8?{k:'rock',x:W+30,y:GY,w:34,h:20}:{k:'bush',x:W+30,y:GY,w:40,h:30})};
+const spawnI=()=>{const k=['film','star','heart'][Math.random()*3|0];objs.push({k,x:W+30,y:GY-40-Math.random()*90,w:22,h:22,item:1,ph:Math.random()*6})};
+/* drawing */
+const pix=(px,py,t,sq,sad)=>{x.save();x.translate(px,py);const bob=st==='run'&&P.j===0?Math.abs(Math.sin(t*14))*3:Math.sin(t*3)*1.5;
+ const sx=1/Math.sqrt(sq),sy=sq;x.translate(0,-bob);
+ // shadow
+ x.fillStyle='rgba(0,0,0,.25)';x.beginPath();x.ellipse(0,bob+2,18,4,0,0,7);x.fill();
+ // feet
+ const f=st==='run'&&P.j===0?Math.sin(t*14)*5:0;x.fillStyle='#e8dcc0';x.beginPath();x.ellipse(-7+f,0,5,3.5,0,0,7);x.ellipse(7-f,0,5,3.5,0,0,7);x.fill();
+ x.scale(sx,sy);
+ // scarf tail
+ x.strokeStyle='#e8735a';x.lineWidth=5;x.lineCap='round';x.beginPath();x.moveTo(-8,-14);x.quadraticCurveTo(-22,-14+Math.sin(t*10)*4,-30,-10+Math.sin(t*12)*5);x.stroke();
+ // body
+ const g=x.createRadialGradient(-6,-30,4,0,-20,24);g.addColorStop(0,'#fffaf0');g.addColorStop(1,'#efe4cc');x.fillStyle=g;x.beginPath();x.ellipse(0,-20,19,20,0,0,7);x.fill();
+ // scarf
+ x.fillStyle='#e8735a';x.beginPath();x.ellipse(0,-12,17,4.5,0,0,7);x.fill();
+ // camera on strap
+ x.fillStyle='#3b4a52';x.beginPath();x.roundRect(4,-12,13,9,2);x.fill();x.fillStyle='#9fd3e6';x.beginPath();x.arc(10.5,-7.5,2.6,0,7);x.fill();
+ // eyes
+ x.fillStyle='#2b2420';if(sad){x.fillRect(-9,-25,6,2);x.fillRect(4,-25,6,2)}else{const bl=(t%3.2)<.12;x.beginPath();bl?(x.rect(-9,-25,5,1.6),x.rect(4,-25,5,1.6)):(x.arc(-6.5,-24,2.6,0,7),x.arc(6.5,-24,2.6,0,7));x.fill();
+  if(!bl){x.fillStyle='#fff';x.beginPath();x.arc(-5.6,-25,.9,0,7);x.arc(7.4,-25,.9,0,7);x.fill()}}
+ x.fillStyle='rgba(240,130,120,.45)';x.beginPath();x.ellipse(-12,-19,3.5,2,0,0,7);x.ellipse(12,-19,3.5,2,0,0,7);x.fill();
+ // leaf sprout
+ x.save();x.translate(0,-39);x.rotate(Math.sin(t*4)*.25);x.strokeStyle='#5c8a4a';x.lineWidth=2;x.beginPath();x.moveTo(0,1);x.lineTo(0,-6);x.stroke();
+ x.fillStyle='#7fb069';x.beginPath();x.ellipse(5,-8,6,3,-.5,0,7);x.fill();x.fillStyle='#93c47d';x.beginPath();x.ellipse(-4,-7,4.5,2.4,.5,0,7);x.fill();x.restore();
+ x.restore()};
+const drawO=(o,t)=>{x.save();x.translate(o.x,o.y);
+ if(o.k==='mush'){x.fillStyle='#efe4cc';x.fillRect(-4,-14,8,14);x.fillStyle='#d9584a';x.beginPath();x.ellipse(0,-15,14,10,0,Math.PI,0);x.fill();x.fillStyle='#fff6e6';x.beginPath();x.arc(-5,-19,2,0,7);x.arc(4,-21,2.4,0,7);x.arc(7,-16,1.5,0,7);x.fill()}
+ else if(o.k==='rock'){x.fillStyle='#55626a';x.beginPath();x.ellipse(0,-9,17,10,0,Math.PI,0);x.fill();x.fillStyle='#6f7d86';x.beginPath();x.ellipse(-4,-12,7,4,0,0,7);x.fill();x.fillStyle='#7fb069';x.beginPath();x.ellipse(8,-15,5,2.5,.4,0,7);x.fill()}
+ else if(o.k==='bush'){x.fillStyle='#2f5e3c';x.beginPath();x.arc(-10,-10,11,0,7);x.arc(6,-14,13,0,7);x.arc(15,-8,9,0,7);x.fill();x.fillStyle='#e8735a';x.beginPath();x.arc(-6,-14,2,0,7);x.arc(9,-19,2,0,7);x.arc(15,-9,2,0,7);x.fill()}
+ else{const b=Math.sin(t*4+o.ph)*4;x.translate(0,b);x.shadowColor='#ffd98a';x.shadowBlur=14;
+  if(o.k==='star'){x.fillStyle='#ffd98a';x.beginPath();for(let i=0;i<10;i++){const r=i%2?4.5:10,a=i*Math.PI/5-Math.PI/2;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.fill()}
+  else if(o.k==='heart'){x.fillStyle='#ff9bb3';x.beginPath();x.moveTo(0,7);x.bezierCurveTo(-12,-2,-6,-11,0,-4);x.bezierCurveTo(6,-11,12,-2,0,7);x.fill()}
+  else{x.fillStyle='#e9e3cf';x.beginPath();x.arc(0,0,9,0,7);x.fill();x.shadowBlur=0;x.fillStyle='#3b4a52';[0,1,2,3,4].forEach(i=>{const a=i*1.2566;x.beginPath();x.arc(Math.cos(a)*5,Math.sin(a)*5,1.8,0,7);x.fill()});x.beginPath();x.arc(0,0,1.6,0,7);x.fill()}}
+ x.restore()};
+const frame=(t,dt)=>{x.clearRect(0,0,W,H);
+ const sk=x.createLinearGradient(0,0,0,H);sk.addColorStop(0,'#0e2430');sk.addColorStop(.6,'#1b3b40');sk.addColorStop(1,'#2a4a3c');x.fillStyle=sk;x.fillRect(0,0,W,H);
+ // moon + stars
+ x.fillStyle='rgba(255,236,190,.9)';x.shadowColor='rgba(255,236,190,.6)';x.shadowBlur=30;x.beginPath();x.arc(W*.82,H*.22,16,0,7);x.fill();x.shadowBlur=0;
+ for(const s0 of stars){x.globalAlpha=.4+.4*Math.sin(t*2+s0.p);x.fillStyle='#fff7dd';x.fillRect(s0.x,s0.y,s0.r,s0.r)}x.globalAlpha=1;
+ for(const L of layers){const off=(dist*L.s)%(L.c.width-W);x.drawImage(L.c,-off,0)}
+ // ground
+ x.fillStyle='#2e5a3f';x.fillRect(0,GY,W,H-GY);x.fillStyle='#3d7050';x.fillRect(0,GY,W,4);
+ x.fillStyle='#4f8a5c';for(let i=-((dist)%24);i<W;i+=24){x.beginPath();x.moveTo(i,GY);x.lineTo(i+3,GY-6);x.lineTo(i+6,GY);x.fill()}
+ // fireflies
+ for(let i=0;i<8;i++){const fx=((i*173+t*20*(i%3+1))%(W+40))-20,fy=GY-30-((i*53)%70)+Math.sin(t*2+i)*8;x.globalAlpha=.5+.5*Math.sin(t*3+i*2);x.fillStyle='#fff3a6';x.beginPath();x.arc(fx,fy,1.6,0,7);x.fill()}x.globalAlpha=1;
+ for(const o of objs)drawO(o,t);
+ pix(P.x,P.y,t,P.sq,st==='over');
+ if(msg){x.globalAlpha=Math.min(1,msgT);x.font='600 13px Inter,sans-serif';const w=x.measureText(msg).width+20;const bx=P.x+16,by=P.y-78;x.fillStyle='#fffaf0';x.beginPath();x.roundRect(bx,by,w,26,13);x.fill();x.beginPath();x.moveTo(bx+10,by+26);x.lineTo(bx+6,by+34);x.lineTo(bx+20,by+26);x.fill();x.fillStyle='#2b2420';x.fillText(msg,bx+10,by+17);x.globalAlpha=1}
+ if(st!=='run'){x.fillStyle='rgba(8,20,24,.35)';x.fillRect(0,0,W,H);x.textAlign='center';x.fillStyle='#fffaf0';x.font='700 '+(W<500?18:22)+'px "Inter Tight",Inter,sans-serif';
+  x.fillText(st==='over'?'Oops! '+score+' ideas collected':(W<560?'Help Pix collect ideas':'Help Pix collect ideas for the next shoot'),W/2,H*.38);x.font='500 13px Inter,sans-serif';x.fillStyle='#ffd98a';
+  x.fillText(st==='over'?'Tap or press Space to try again':(W<560?'Tap to run · tap again to jump':'Tap, click or press Space to run and jump (twice for a double jump)'),W/2,H*.38+24);x.textAlign='start'}};
+const hit=(o)=>Math.abs(o.x-P.x)<(o.w/2+12)&&(o.item?Math.abs(o.y-(P.y-20))<26:P.y>o.y-o.h+6);
+const tick=now=>{raf=0;if(!vis||document.hidden)return;const t=now/1000,dt=Math.min(.033,last?t-last:.016);last=t;
+ if(st==='run'){spd=Math.min(520,spd+dt*8);dist+=spd*dt;P.vy+=1500*dt;P.y+=P.vy*dt;if(P.y>=GY){P.y=GY;P.vy=0;P.j=0}P.sq+=(1-P.sq)*Math.min(1,dt*10);
+  nextO-=dt;if(nextO<=0){spawnO();nextO=.9+Math.random()*1.1-Math.min(.4,score*.01)}nextI-=dt;if(nextI<=0){spawnI();nextI=.7+Math.random()*.9}
+  for(const o of objs)o.x-=spd*dt;
+  objs=objs.filter(o=>{if(o.x<-40)return false;if(hit(o)){if(o.item){score++;sE.textContent=score;if(score%10===0){msg=LINES[(score/10-1)%LINES.length];msgT=2.2}return false}st='over';if(score>best){best=score;bE.textContent=best;localStorage.setItem('pixBest',best)}}return true})}
+ else{dist+=st==='idle'?40*dt:0}
+ if(msg){msgT-=dt;if(msgT<=0)msg=null}
+ frame(t,dt);if(!RM||st==='run')raf=requestAnimationFrame(tick)};
+const go=()=>{if(!raf&&vis&&!document.hidden){last=0;raf=requestAnimationFrame(tick)}};
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;go()},{threshold:.15}).observe(cv);
+document.addEventListener('visibilitychange',go);
 })();
 </script>
 </body>
