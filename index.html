@@ -1243,7 +1243,7 @@ if(ar){const ii=document.getElementById('ar-i');document.getElementById('ar-n').
   requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove('in')));set(k);setTimeout(()=>old.remove(),520)},2200)}
 })();
 /* Deadline Dash: loaded only when opened */
-(()=>{let p=null;const load=()=>p||(p=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='game/dash.js?v=2';sc.onload=ok;sc.onerror=()=>{p=null;no()};document.head.appendChild(sc)}));
+(()=>{let p=null;const load=()=>p||(p=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='game/dash.js?v=3';sc.onload=ok;sc.onerror=()=>{p=null;no()};document.head.appendChild(sc)}));
  const open=()=>load().then(()=>window.LDash.open()).catch(()=>{});
  document.querySelectorAll('[data-play]').forEach(b=>{b.addEventListener('click',e=>{e.stopPropagation();open()});b.addEventListener('pointerenter',load,{once:true})});
  const st=document.getElementById('stage');if(st){let d=null;st.addEventListener('pointerdown',e=>{d={x:e.clientX,y:e.clientY,t:performance.now()}});

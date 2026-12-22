@@ -21,7 +21,8 @@ const css=`.dd{position:fixed;inset:0;z-index:9999;background:#8fd3ff;display:no
 const css2=`.dd-turn{position:absolute;left:50%;top:30%;transform:translate(-50%,-50%) scale(.6);opacity:0;font:800 clamp(34px,7vw,64px)/1 "Inter Tight",Inter,sans-serif;color:#fff;-webkit-text-stroke:2px #1d1630;text-shadow:0 5px 0 #1d1630;transition:.25s;pointer-events:none;z-index:2;white-space:nowrap}
 .dd-turn.on{opacity:1;transform:translate(-50%,-50%) scale(1)}.dd-x2{background:#5cc8ff!important;color:#fff}.dd-load{position:absolute;inset:0;display:grid;place-items:center;font:600 16px Inter,sans-serif;color:#1d1630}
 .dd-room{position:absolute;left:50%;top:18%;transform:translateX(-50%);background:#1d1630;color:#fff;border-radius:99px;padding:8px 18px;font:700 14px/1 Inter,sans-serif;letter-spacing:.08em;opacity:0;transition:.4s;pointer-events:none;z-index:2}.dd-room.on{opacity:1}
-@media(max-width:560px){.dd-ping{top:112px}}`;
+@media(max-width:560px){.dd-ping{top:112px}}
+body .dd,body .dd *{cursor:default!important}body .dd button{cursor:pointer!important}body:has(.dd.on) .cur,body:has(.dd.on) .cur-d{opacity:0!important}`;
 const st=document.createElement('style');st.textContent=css+css2;document.head.appendChild(st);
 const root=document.createElement('div');root.className='dd';root.style.background='#f3e2cc';root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-label','Deadline Dash, a small game');
 root.innerHTML='<canvas></canvas><div class="dd-load">Loading the office…</div><div class="dd-hud"><span>Leads<b id="dd-l">0</b></span><span>Distance<b id="dd-d">0m</b></span><span>Best<b id="dd-bs">0m</b></span><span class="dd-x2" id="dd-m" hidden>x2 leads</span></div><div class="dd-ping" id="dd-p"></div><div class="dd-room" id="dd-r"></div><div class="dd-turn" id="dd-t"></div><button class="dd-x" type="button" aria-label="Close the game">✕</button><div class="dd-card" id="dd-c" style="display:none"></div>';
